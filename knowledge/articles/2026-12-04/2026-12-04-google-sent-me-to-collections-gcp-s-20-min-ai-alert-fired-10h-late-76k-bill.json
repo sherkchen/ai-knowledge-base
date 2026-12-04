@@ -1,0 +1,34 @@
+{
+  "id": "rss-20261204-020",
+  "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+  "source": "rss_feed",
+  "source_url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
+  "summary": "GCP Vertex AI告警延迟10小时，用户遭7.6万美元账单并被催收",
+  "highlights": [
+    "GCP 20分钟AI告警延迟10小时才触发",
+    "用户面临7.6万美元账单并被发送至催收",
+    "引发对云服务计费与告警机制的讨论"
+  ],
+  "tags": [
+    "google-cloud",
+    "vertex-ai",
+    "billing",
+    "alerting",
+    "incident",
+    "cost-management",
+    "gcp",
+    "ai"
+  ],
+  "relevance_score": 7,
+  "score_reason": "涉及Vertex AI服务告警与账单事故，与AI云平台相关",
+  "author": "sheep1165",
+  "published_at": "Fri, 04 Dec 2026 13:35:38 +0000",
+  "fetched_at": "2026-12-04T16:42:35.837928+00:00",
+  "status": "draft",
+  "category": "news",
+  "channels": [
+    "telegram",
+    "feishu"
+  ],
+  "slug": "google-sent-me-to-collections-gcp-s-20-min-ai-alert-fired-10h-late-76k-bill"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "rss-20261204-030",
+  "title": "Deeper in the Tropics: Transferable Neural Scheduling on Switched Max-Plus Models",
+  "source": "rss_feed",
+  "source_url": "https://arxiv.org/abs/2612.04583",
+  "summary": "论文提出基于切换max-plus模型的神经调度策略，用PPO联合训练双网络，零搜索性能超越MPC并具迁移性。",
+  "highlights": [
+    "用19个特征的神经网络替代7特征线性评分，提升调度策略表达能力。",
+    "联合训练状态相关释放日期，并采用适配混合动作的PPO更新。",
+    "无测试时搜索的贪婪策略在六个场景均优于MPC-1+，决策快37-91倍。"
+  ],
+  "tags": [
+    "neural-scheduling",
+    "max-plus",
+    "reinforcement-learning",
+    "ppo",
+    "job-shop",
+    "transfer-learning",
+    "discrete-event-systems"
+  ],
+  "relevance_score": 9,
+  "score_reason": "涉及强化学习与神经网络调度，主题高度相关",
+  "author": "Boussad Addad",
+  "published_at": "Fri, 04 Dec 2026 00:00:00 -0500",
+  "fetched_at": "2026-12-04T16:42:35.838040+00:00",
+  "status": "draft",
+  "category": "paper",
+  "channels": [
+    "telegram",
+    "feishu"
+  ],
+  "slug": "deeper-in-the-tropics-transferable-neural-scheduling-on-switched-max-plus-models"
+}

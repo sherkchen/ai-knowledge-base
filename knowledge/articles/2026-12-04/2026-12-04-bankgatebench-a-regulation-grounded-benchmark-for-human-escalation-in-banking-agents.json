@@ -1,0 +1,34 @@
+{
+  "id": "rss-20261204-027",
+  "title": "BankGateBench: A Regulation-Grounded Benchmark for Human Escalation in Banking Agents",
+  "source": "rss_feed",
+  "source_url": "https://arxiv.org/abs/2612.04538",
+  "summary": "BankGateBench基准构建558个银行场景，评估LLM智能体识别需人工审批操作的能力，最佳模型仅解决46.6%案例集。",
+  "highlights": [
+    "包含83个扰动集、65条适用规则及39条欧盟/英国干扰规则",
+    "最佳模型平均仅解决46.6%的案例集，表现不一致",
+    "模型错误类型不同：漏批26.7%、过度升级25.5%"
+  ],
+  "tags": [
+    "llm",
+    "agents",
+    "benchmark",
+    "banking",
+    "compliance",
+    "regulation",
+    "escalation",
+    "evaluation"
+  ],
+  "relevance_score": 9,
+  "score_reason": "直接评估LLM智能体在银行合规中的人类升级判断",
+  "author": "Abdalla Mohamed, Ahmed Abdelmoneim, Shahir Daya, Alexandre Boulenger",
+  "published_at": "Fri, 04 Dec 2026 00:00:00 -0500",
+  "fetched_at": "2026-12-04T16:42:35.838010+00:00",
+  "status": "draft",
+  "category": "paper",
+  "channels": [
+    "telegram",
+    "feishu"
+  ],
+  "slug": "bankgatebench-a-regulation-grounded-benchmark-for-human-escalation-in-banking-agents"
+}

@@ -1,0 +1,34 @@
+{
+  "id": "rss-20261204-022",
+  "title": "Knowledge compression and reuse in AI and human contributions to mathematics",
+  "source": "rss_feed",
+  "source_url": "https://arxiv.org/abs/2612.04372",
+  "summary": "研究通过Mathlib测量AI智能体与人类数学贡献的知识压缩与复用，发现AI证明压缩债务远高于人类，影响后续复用。",
+  "highlights": [
+    "定义概念、技术、演绎三维知识压缩及压缩债务指标",
+    "比较OpenAI智能体192个定理与人类项目及Mathlib全部定理",
+    "AI生成的证明长度约为人类同类20倍，压缩债务更高，影响复用"
+  ],
+  "tags": [
+    "knowledge compression",
+    "ai agents",
+    "formal mathematics",
+    "lean",
+    "mathlib",
+    "theorem proving",
+    "compression debt",
+    "reuse"
+  ],
+  "relevance_score": 9,
+  "score_reason": "研究AI智能体在数学知识压缩与复用中的表现",
+  "author": "Yunkun He, Hankun Jiang, Junliu Jiang, Xiaoyang Zhang, Alec Kirkley",
+  "published_at": "Fri, 04 Dec 2026 00:00:00 -0500",
+  "fetched_at": "2026-12-04T16:42:35.837952+00:00",
+  "status": "draft",
+  "category": "paper",
+  "channels": [
+    "telegram",
+    "feishu"
+  ],
+  "slug": "knowledge-compression-and-reuse-in-ai-and-human-contributions-to-mathematics"
+}

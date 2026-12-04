@@ -1,0 +1,33 @@
+{
+  "id": "rss-20261204-034",
+  "title": "Agentic Aerospace Engineering Design Case Study Using GenAI Workbench",
+  "source": "rss_feed",
+  "source_url": "https://arxiv.org/abs/2612.04639",
+  "summary": "论文提出GenAI Workbench，用LLM智能体执行火箭设计预测、生成和修复任务，评估六种模型在预算下的表现与能耗。",
+  "highlights": [
+    "多数模型在远地点预测中未超过常数猜测，仅一个推理模型以约3.5万token/次通过34/66",
+    "72B模型生成51/66通过设计，但重新按任务阻力仿真后仅16个仍通过",
+    "修复任务通过65/66；最小模型和4-bit导出在多数生成中火箭装配反向"
+  ],
+  "tags": [
+    "llm agents",
+    "engineering design",
+    "aerospace",
+    "rocketpy",
+    "token budget",
+    "simulation",
+    "evaluation benchmark"
+  ],
+  "relevance_score": 9,
+  "score_reason": "直接研究LLM智能体在工程设计中的评估与预算",
+  "author": "H. Sinan Bank, Daniel R. Herber",
+  "published_at": "Fri, 04 Dec 2026 00:00:00 -0500",
+  "fetched_at": "2026-12-04T16:42:35.838083+00:00",
+  "status": "draft",
+  "category": "paper",
+  "channels": [
+    "telegram",
+    "feishu"
+  ],
+  "slug": "agentic-aerospace-engineering-design-case-study-using-genai-workbench"
+}

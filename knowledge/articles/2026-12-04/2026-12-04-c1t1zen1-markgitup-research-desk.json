@@ -1,0 +1,34 @@
+{
+  "id": "github-20261204-018",
+  "title": "c1t1zen1/markgitup-research-desk",
+  "source": "github_trending",
+  "source_url": "https://github.com/c1t1zen1/markgitup-research-desk",
+  "summary": "自主每小时研究台：本地LLM从24个AI/政策/市场主题中选择新角度，SearXNG收集证据，需2+独立来源才发布，静态站零依赖，基于Hermes Agent构建。",
+  "highlights": [
+    "本地LLM每小时从24个AI/政策/市场主题自动选题",
+    "使用SearXNG收集证据，至少2个独立来源才发布",
+    "零依赖静态站，采用Hermes Agent构建"
+  ],
+  "tags": [
+    "autonomous-agents",
+    "agentic-ai",
+    "llm",
+    "automation",
+    "research",
+    "ai-policy",
+    "searxng",
+    "hermes-agent"
+  ],
+  "relevance_score": 10,
+  "score_reason": "基于LLM的自主智能体研究自动化项目，高度相关",
+  "author": "c1t1zen1",
+  "published_at": "2026-07-30T19:28:33Z",
+  "fetched_at": "2026-12-04T16:42:35.837907+00:00",
+  "status": "draft",
+  "category": "tool",
+  "channels": [
+    "telegram",
+    "feishu"
+  ],
+  "slug": "c1t1zen1-markgitup-research-desk"
+}

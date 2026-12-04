@@ -2017,6 +2017,105 @@
       "fetched_at": "2026-11-27T17:52:50.204538+00:00"
     },
     {
+      "id": "github-20261204-005",
+      "title": "sinanuozdemir/oreilly-llm-rl-alignment",
+      "category": "other",
+      "slug": "sinanuozdemir-oreilly-llm-rl-alignment",
+      "relevance_score": 10,
+      "status": "draft",
+      "fetched_at": "2026-12-04T16:42:35.837768+00:00"
+    },
+    {
+      "id": "github-20261204-008",
+      "title": "mchittineni/ultimate-ai-engineering-guide",
+      "category": "other",
+      "slug": "mchittineni-ultimate-ai-engineering-guide",
+      "relevance_score": 10,
+      "status": "draft",
+      "fetched_at": "2026-12-04T16:42:35.837807+00:00"
+    },
+    {
+      "id": "github-20261204-012",
+      "title": "ankitsharma-tech/Polyagent-Research-Intelligence",
+      "category": "tool",
+      "slug": "ankitsharma-tech-polyagent-research-intelligence",
+      "relevance_score": 10,
+      "status": "draft",
+      "fetched_at": "2026-12-04T16:42:35.837850+00:00"
+    },
+    {
+      "id": "github-20261204-013",
+      "title": "BjornMelin/polyagent-research-intelligence",
+      "category": "tool",
+      "slug": "bjornmelin-polyagent-research-intelligence",
+      "relevance_score": 10,
+      "status": "draft",
+      "fetched_at": "2026-12-04T16:42:35.837860+00:00"
+    },
+    {
+      "id": "github-20261204-016",
+      "title": "billy-enrizky/crewai-research-assistant",
+      "category": "tool",
+      "slug": "billy-enrizky-crewai-research-assistant",
+      "relevance_score": 10,
+      "status": "draft",
+      "fetched_at": "2026-12-04T16:42:35.837887+00:00"
+    },
+    {
+      "id": "github-20261204-018",
+      "title": "c1t1zen1/markgitup-research-desk",
+      "category": "tool",
+      "slug": "c1t1zen1-markgitup-research-desk",
+      "relevance_score": 10,
+      "status": "draft",
+      "fetched_at": "2026-12-04T16:42:35.837907+00:00"
+    },
+    {
+      "id": "rss-20261204-024",
+      "title": "SKILLTIDE: Managing the Tencent Machine Learning Platform Agent with Evolving Skills",
+      "category": "paper",
+      "slug": "skilltide-managing-the-tencent-machine-learning-platform-agent-with-evolving-skills",
+      "relevance_score": 10,
+      "status": "draft",
+      "fetched_at": "2026-12-04T16:42:35.837974+00:00"
+    },
+    {
+      "id": "rss-20261204-025",
+      "title": "ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments",
+      "category": "paper",
+      "slug": "orgworld-benchmarking-ai-agents-as-collaborative-coworkers-in-realistic-company-environments",
+      "relevance_score": 10,
+      "status": "draft",
+      "fetched_at": "2026-12-04T16:42:35.837986+00:00"
+    },
+    {
+      "id": "rss-20261204-026",
+      "title": "TagOut: Safely Restricting Agent Tools Without Over-Refusal or False Promises",
+      "category": "paper",
+      "slug": "tagout-safely-restricting-agent-tools-without-over-refusal-or-false-promises",
+      "relevance_score": 10,
+      "status": "draft",
+      "fetched_at": "2026-12-04T16:42:35.837996+00:00"
+    },
+    {
+      "id": "rss-20261204-033",
+      "title": "AudioAgentBench: Evaluating Multi-Turn Voice Agents on Real-World Tasks",
+      "category": "paper",
+      "slug": "audioagentbench-evaluating-multi-turn-voice-agents-on-real-world-tasks",
+      "relevance_score": 10,
+      "status": "draft",
+      "fetched_at": "2026-12-04T16:42:35.838073+00:00"
+    },
+    {
+      "id": "rss-20261204-035",
+      "title": "Paper2Frame: Framework-Conditioned Paper-to-Code Generation with Coding Agents",
+      "category": "paper",
+      "slug": "paper2frame-framework-conditioned-paper-to-code-generation-with-coding-agents",
+      "relevance_score": 10,
+      "status": "draft",
+      "fetched_at": "2026-12-04T16:42:35.838095+00:00"
+    },
+    {
       "id": "github-20260616-001",
       "title": "nitefood/ai-bash",
       "category": "tool",
@@ -5086,6 +5185,186 @@
       "fetched_at": "2026-11-27T17:52:50.204546+00:00"
     },
     {
+      "id": "github-20261204-001",
+      "title": "tianlinxu312/Everything-about-LLMs",
+      "category": "research",
+      "slug": "tianlinxu312-everything-about-llms",
+      "relevance_score": 9,
+      "status": "draft",
+      "fetched_at": "2026-12-04T16:42:35.835297+00:00"
+    },
+    {
+      "id": "github-20261204-002",
+      "title": "shibing624/ai-paper-analysis",
+      "category": "research",
+      "slug": "shibing624-ai-paper-analysis",
+      "relevance_score": 9,
+      "status": "draft",
+      "fetched_at": "2026-12-04T16:42:35.837720+00:00"
+    },
+    {
+      "id": "github-20261204-003",
+      "title": "nitefood/ai-bash",
+      "category": "tool",
+      "slug": "nitefood-ai-bash",
+      "relevance_score": 9,
+      "status": "draft",
+      "fetched_at": "2026-12-04T16:42:35.837744+00:00"
+    },
+    {
+      "id": "github-20261204-004",
+      "title": "ruankie/ecrivai",
+      "category": "tool",
+      "slug": "ruankie-ecrivai",
+      "relevance_score": 9,
+      "status": "draft",
+      "fetched_at": "2026-12-04T16:42:35.837757+00:00"
+    },
+    {
+      "id": "github-20261204-006",
+      "title": "Md-Emon-Hasan/MediGenius",
+      "category": "tool",
+      "slug": "md-emon-hasan-medigenius",
+      "relevance_score": 9,
+      "status": "draft",
+      "fetched_at": "2026-12-04T16:42:35.837778+00:00"
+    },
+    {
+      "id": "github-20261204-009",
+      "title": "ythx-101/x-profile-analyzer",
+      "category": "tool",
+      "slug": "ythx-101-x-profile-analyzer",
+      "relevance_score": 9,
+      "status": "draft",
+      "fetched_at": "2026-12-04T16:42:35.837821+00:00"
+    },
+    {
+      "id": "github-20261204-010",
+      "title": "kael-bit/engram-rs",
+      "category": "tool",
+      "slug": "kael-bit-engram-rs",
+      "relevance_score": 9,
+      "status": "draft",
+      "fetched_at": "2026-12-04T16:42:35.837831+00:00"
+    },
+    {
+      "id": "github-20261204-014",
+      "title": "richer-richard/socratic-council",
+      "category": "tool",
+      "slug": "richer-richard-socratic-council",
+      "relevance_score": 9,
+      "status": "draft",
+      "fetched_at": "2026-12-04T16:42:35.837868+00:00"
+    },
+    {
+      "id": "github-20261204-015",
+      "title": "rasmurtech/DeepSeekDeepResearch",
+      "category": "tool",
+      "slug": "rasmurtech-deepseekdeepresearch",
+      "relevance_score": 9,
+      "status": "draft",
+      "fetched_at": "2026-12-04T16:42:35.837879+00:00"
+    },
+    {
+      "id": "github-20261204-017",
+      "title": "techsaurabh-394/ai-engineer-roadmap",
+      "category": "other",
+      "slug": "techsaurabh-394-ai-engineer-roadmap",
+      "relevance_score": 9,
+      "status": "draft",
+      "fetched_at": "2026-12-04T16:42:35.837898+00:00"
+    },
+    {
+      "id": "rss-20261204-021",
+      "title": "Intellectual Debt After Generative AI",
+      "category": "news",
+      "slug": "intellectual-debt-after-generative-ai",
+      "relevance_score": 9,
+      "status": "draft",
+      "fetched_at": "2026-12-04T16:42:35.837943+00:00"
+    },
+    {
+      "id": "rss-20261204-022",
+      "title": "Knowledge compression and reuse in AI and human contributions to mathematics",
+      "category": "paper",
+      "slug": "knowledge-compression-and-reuse-in-ai-and-human-contributions-to-mathematics",
+      "relevance_score": 9,
+      "status": "draft",
+      "fetched_at": "2026-12-04T16:42:35.837952+00:00"
+    },
+    {
+      "id": "rss-20261204-023",
+      "title": "The Impossibility of Universal Alignment: What Must be Sacrificed?",
+      "category": "paper",
+      "slug": "the-impossibility-of-universal-alignment-what-must-be-sacrificed",
+      "relevance_score": 9,
+      "status": "draft",
+      "fetched_at": "2026-12-04T16:42:35.837963+00:00"
+    },
+    {
+      "id": "rss-20261204-027",
+      "title": "BankGateBench: A Regulation-Grounded Benchmark for Human Escalation in Banking Agents",
+      "category": "paper",
+      "slug": "bankgatebench-a-regulation-grounded-benchmark-for-human-escalation-in-banking-agents",
+      "relevance_score": 9,
+      "status": "draft",
+      "fetched_at": "2026-12-04T16:42:35.838010+00:00"
+    },
+    {
+      "id": "rss-20261204-029",
+      "title": "TURF: Outcome-Grounded Uncertainty Quantification for Tool-Interacting LLM Agents",
+      "category": "paper",
+      "slug": "turf-outcome-grounded-uncertainty-quantification-for-tool-interacting-llm-agents",
+      "relevance_score": 9,
+      "status": "draft",
+      "fetched_at": "2026-12-04T16:42:35.838029+00:00"
+    },
+    {
+      "id": "rss-20261204-030",
+      "title": "Deeper in the Tropics: Transferable Neural Scheduling on Switched Max-Plus Models",
+      "category": "paper",
+      "slug": "deeper-in-the-tropics-transferable-neural-scheduling-on-switched-max-plus-models",
+      "relevance_score": 9,
+      "status": "draft",
+      "fetched_at": "2026-12-04T16:42:35.838040+00:00"
+    },
+    {
+      "id": "rss-20261204-031",
+      "title": "Which Read Supplied That Reply? Auditing Shared and Cached MCP Work",
+      "category": "paper",
+      "slug": "which-read-supplied-that-reply-auditing-shared-and-cached-mcp-work",
+      "relevance_score": 9,
+      "status": "draft",
+      "fetched_at": "2026-12-04T16:42:35.838051+00:00"
+    },
+    {
+      "id": "rss-20261204-032",
+      "title": "A Game-Integrated On-Device Gaming Assistant",
+      "category": "paper",
+      "slug": "a-game-integrated-on-device-gaming-assistant",
+      "relevance_score": 9,
+      "status": "draft",
+      "fetched_at": "2026-12-04T16:42:35.838063+00:00"
+    },
+    {
+      "id": "rss-20261204-034",
+      "title": "Agentic Aerospace Engineering Design Case Study Using GenAI Workbench",
+      "category": "paper",
+      "slug": "agentic-aerospace-engineering-design-case-study-using-genai-workbench",
+      "relevance_score": 9,
+      "status": "draft",
+      "fetched_at": "2026-12-04T16:42:35.838083+00:00"
+    },
+    {
+      "id": "rss-20261204-036",
+      "title": "PsyCogSim: Creating and Evaluating Psychiatry Interview Transcript Generation using Cognitive Model based Synthetic Patient Simulation",
+      "category": "paper",
+      "slug": "psycogsim-creating-and-evaluating-psychiatry-interview-transcript-generation-using-cognitive-model-based-synthetic-patient-simulation",
+      "relevance_score": 9,
+      "status": "draft",
+      "fetched_at": "2026-12-04T16:42:35.838106+00:00"
+    },
+    {
       "id": "github-20260616-009",
       "title": "SukritiC/ai-mastery-hub",
       "category": "other",
@@ -6202,6 +6481,24 @@
       "fetched_at": "2026-11-27T17:52:50.204504+00:00"
     },
     {
+      "id": "github-20261204-011",
+      "title": "akshaymittal143/CloudyBot-DevOps-AI",
+      "category": "tool",
+      "slug": "akshaymittal143-cloudybot-devops-ai",
+      "relevance_score": 8,
+      "status": "draft",
+      "fetched_at": "2026-12-04T16:42:35.837841+00:00"
+    },
+    {
+      "id": "rss-20261204-028",
+      "title": "Intelligence as a Resource",
+      "category": "paper",
+      "slug": "intelligence-as-a-resource",
+      "relevance_score": 8,
+      "status": "draft",
+      "fetched_at": "2026-12-04T16:42:35.838020+00:00"
+    },
+    {
       "id": "rss-20260616-023",
       "title": "Hyperdimensional computing for structured querying on tabular data embeddings",
       "category": "paper",
@@ -6526,6 +6823,33 @@
       "fetched_at": "2026-11-27T17:52:50.204395+00:00"
     },
     {
+      "id": "github-20261204-007",
+      "title": "SpreadSheets600/TidyTabs",
+      "category": "tool",
+      "slug": "spreadsheets600-tidytabs",
+      "relevance_score": 7,
+      "status": "draft",
+      "fetched_at": "2026-12-04T16:42:35.837793+00:00"
+    },
+    {
+      "id": "rss-20261204-019",
+      "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+      "category": "news",
+      "slug": "did-ai-rediscover-a-cryptographic-attack-nsa-had-known-since-2015",
+      "relevance_score": 7,
+      "status": "draft",
+      "fetched_at": "2026-12-04T16:42:35.837916+00:00"
+    },
+    {
+      "id": "rss-20261204-020",
+      "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+      "category": "news",
+      "slug": "google-sent-me-to-collections-gcp-s-20-min-ai-alert-fired-10h-late-76k-bill",
+      "relevance_score": 7,
+      "status": "draft",
+      "fetched_at": "2026-12-04T16:42:35.837928+00:00"
+    },
+    {
       "id": "rss-20260703-016",
       "title": "Liva AI (YC S25) Is Hiring",
       "category": "other",
@@ -6598,6 +6922,6 @@
       "fetched_at": "2026-06-26T10:55:22.327694+00:00"
     }
   ],
-  "total_count": 733,
-  "updated_at": "2026-11-27T17:52:50.210776+00:00"
+  "total_count": 769,
+  "updated_at": "2026-12-04T16:42:35.847878+00:00"
 }

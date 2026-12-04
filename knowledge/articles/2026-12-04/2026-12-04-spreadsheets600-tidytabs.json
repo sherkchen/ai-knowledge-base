@@ -1,0 +1,33 @@
+{
+  "id": "github-20261204-007",
+  "title": "SpreadSheets600/TidyTabs",
+  "source": "github_trending",
+  "source_url": "https://github.com/SpreadSheets600/TidyTabs",
+  "summary": "基于OpenRouter LLM的AI浏览器标签自动整理工具，按主题、域名和上下文分组。",
+  "highlights": [
+    "利用OpenRouter调用多种LLM（含Gemini）整理标签",
+    "按主题、域名和上下文自动分组浏览器标签页",
+    "JavaScript开发的Chrome扩展，当前38 stars"
+  ],
+  "tags": [
+    "chrome-extension",
+    "openrouter",
+    "gemini-api",
+    "tabs-management",
+    "llm",
+    "ai-tool",
+    "javascript"
+  ],
+  "relevance_score": 7,
+  "score_reason": "直接集成OpenRouter和Gemini，属于AI工具应用，但非核心研究。",
+  "author": "SpreadSheets600",
+  "published_at": "2026-01-15T06:08:30Z",
+  "fetched_at": "2026-12-04T16:42:35.837793+00:00",
+  "status": "draft",
+  "category": "tool",
+  "channels": [
+    "telegram",
+    "feishu"
+  ],
+  "slug": "spreadsheets600-tidytabs"
+}

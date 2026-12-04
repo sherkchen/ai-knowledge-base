@@ -1,0 +1,34 @@
+{
+  "id": "rss-20261204-019",
+  "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+  "source": "rss_feed",
+  "source_url": "https://an.dywa.ng/ecc.html",
+  "summary": "AI重新发现NSA自2015年已知的密码攻击，引发关注。",
+  "highlights": [
+    "AI在密码分析中重新发现椭圆曲线攻击",
+    "NSA据称自2015年起已掌握该攻击",
+    "引发对AI安全研究能力的关注"
+  ],
+  "tags": [
+    "ai",
+    "cryptography",
+    "cryptanalysis",
+    "nsa",
+    "security",
+    "vulnerability",
+    "elliptic-curve",
+    "research"
+  ],
+  "relevance_score": 7,
+  "score_reason": "AI密码分析能力展示，与AI安全密切相关",
+  "author": "cbeuw",
+  "published_at": "Fri, 04 Dec 2026 16:00:11 +0000",
+  "fetched_at": "2026-12-04T16:42:35.837916+00:00",
+  "status": "draft",
+  "category": "news",
+  "channels": [
+    "telegram",
+    "feishu"
+  ],
+  "slug": "did-ai-rediscover-a-cryptographic-attack-nsa-had-known-since-2015"
+}

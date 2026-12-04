@@ -1,0 +1,33 @@
+{
+  "id": "rss-20261204-033",
+  "title": "AudioAgentBench: Evaluating Multi-Turn Voice Agents on Real-World Tasks",
+  "source": "rss_feed",
+  "source_url": "https://arxiv.org/abs/2612.04598",
+  "summary": "提出AudioAgentBench基准，用固定音频轨迹评估多轮语音代理在真实任务中的工具使用、状态跟踪与纠错能力。",
+  "highlights": [
+    "固定音频轨迹支持可复现的轮次级评估，覆盖工具使用、状态跟踪、歧义处理等维度。",
+    "评估七个实时语音代理系统，最佳平均通过率80.3%，但前四名置信区间重叠。",
+    "行动轮工具准确率最高61.4%，易混淆名称调度任务降至32.3%，级联错误最高放大3.15倍。"
+  ],
+  "tags": [
+    "voice agents",
+    "benchmark",
+    "llm evaluation",
+    "multi-turn",
+    "tool use",
+    "realtime voice",
+    "agent evaluation"
+  ],
+  "relevance_score": 10,
+  "score_reason": "直接评估实时语音代理与LLM工具使用，高度相关。",
+  "author": "Gardenia Liu, Yi-Hao Peng, Kamryn Ohly, Oliver Johansson, Hileamlak Yitayew, Jaden Zhang, Grace Li",
+  "published_at": "Fri, 04 Dec 2026 00:00:00 -0500",
+  "fetched_at": "2026-12-04T16:42:35.838073+00:00",
+  "status": "draft",
+  "category": "paper",
+  "channels": [
+    "telegram",
+    "feishu"
+  ],
+  "slug": "audioagentbench-evaluating-multi-turn-voice-agents-on-real-world-tasks"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "github-20261204-009",
+  "title": "ythx-101/x-profile-analyzer",
+  "source": "github_trending",
+  "source_url": "https://github.com/ythx-101/x-profile-analyzer",
+  "summary": "无需X API密钥，通过Nitter+Camofox抓取最多约300条公开推文，用MiniMax或OpenAI兼容LLM生成10维用户画像报告。",
+  "highlights": [
+    "无需登录或X API密钥即可分析推特用户",
+    "抓取最多约300条公开推文，生成10维画像（话题、风格、动机、活跃热力图）",
+    "支持MiniMax及任何OpenAI兼容LLM"
+  ],
+  "tags": [
+    "ai-agent",
+    "llm",
+    "persona-analysis",
+    "twitter-analysis",
+    "openai-compatible",
+    "no-api-key",
+    "nitter"
+  ],
+  "relevance_score": 9,
+  "score_reason": "直接使用LLM构建用户画像分析Agent，高度相关",
+  "author": "ythx-101",
+  "published_at": "2026-02-19T03:49:30Z",
+  "fetched_at": "2026-12-04T16:42:35.837821+00:00",
+  "status": "draft",
+  "category": "tool",
+  "channels": [
+    "telegram",
+    "feishu"
+  ],
+  "slug": "ythx-101-x-profile-analyzer"
+}

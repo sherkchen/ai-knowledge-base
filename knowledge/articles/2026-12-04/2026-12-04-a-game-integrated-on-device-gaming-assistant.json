@@ -1,0 +1,33 @@
+{
+  "id": "rss-20261204-032",
+  "title": "A Game-Integrated On-Device Gaming Assistant",
+  "source": "rss_feed",
+  "source_url": "https://arxiv.org/abs/2612.04595",
+  "summary": "提出一种设备端游戏助手，利用小型LLM智能体读取游戏引擎状态和文档，动态回答策略游戏问题。",
+  "highlights": [
+    "采用小型端侧LLM迭代规划、查询和优化回答，降低查询成本",
+    "混合检索管线结合开发者文档与动态游戏状态检索工具",
+    "在《全面战争：法老》回合制部分实现，336个问题评估优于消融系统"
+  ],
+  "tags": [
+    "on-device llm",
+    "game assistant",
+    "agent",
+    "retrieval augmented generation",
+    "strategy games",
+    "arxiv",
+    "game state"
+  ],
+  "relevance_score": 9,
+  "score_reason": "直接探讨端侧LLM智能体与检索增强架构，高度相关",
+  "author": "Dominik Jeurissen, Ji-Eun Lee, Ram Rangan, Duygu \\c{C}akmak",
+  "published_at": "Fri, 04 Dec 2026 00:00:00 -0500",
+  "fetched_at": "2026-12-04T16:42:35.838063+00:00",
+  "status": "draft",
+  "category": "paper",
+  "channels": [
+    "telegram",
+    "feishu"
+  ],
+  "slug": "a-game-integrated-on-device-gaming-assistant"
+}

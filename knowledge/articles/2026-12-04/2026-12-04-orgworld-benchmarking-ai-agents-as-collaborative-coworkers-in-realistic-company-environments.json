@@ -1,0 +1,33 @@
+{
+  "id": "rss-20261204-025",
+  "title": "ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments",
+  "source": "rss_feed",
+  "source_url": "https://arxiv.org/abs/2612.04464",
+  "summary": "ORGWorld基准模拟56个公司环境，测试AI智能体在九小时工作日中协作完成组织任务，前沿模型最高解决69.6%。",
+  "highlights": [
+    "构建56个模拟公司环境，每个包含九小时工作日、九个业务系统和15位模拟同事。",
+    "任务结合日常运营与跨部门项目，需智能体推断义务、重排优先级并协调同事。",
+    "18个前沿模型中Claude Fable 5.2解决69.6%工作日，13个模型低于20%，揭示自主组织工作可靠性差距。"
+  ],
+  "tags": [
+    "ai agents",
+    "benchmark",
+    "llm",
+    "multi-agent",
+    "collaboration",
+    "evaluation",
+    "organizational"
+  ],
+  "relevance_score": 10,
+  "score_reason": "直接评估AI智能体在真实组织环境中的自主协作能力",
+  "author": "Yingpeng Ma, Yifei Leng, Yixin Huang, Yurun Chen, Chiyu Song, Shudong Liu, Jianing Zhao, Pu Shi, Xinyi Yang, Yafu Li, Jianhao Yan, Yun Luo, Dehan Kong, Derek F. Wong",
+  "published_at": "Fri, 04 Dec 2026 00:00:00 -0500",
+  "fetched_at": "2026-12-04T16:42:35.837986+00:00",
+  "status": "draft",
+  "category": "paper",
+  "channels": [
+    "telegram",
+    "feishu"
+  ],
+  "slug": "orgworld-benchmarking-ai-agents-as-collaborative-coworkers-in-realistic-company-environments"
+}

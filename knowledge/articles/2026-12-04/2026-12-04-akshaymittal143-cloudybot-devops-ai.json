@@ -1,0 +1,34 @@
+{
+  "id": "github-20261204-011",
+  "title": "akshaymittal143/CloudyBot-DevOps-AI",
+  "source": "github_trending",
+  "source_url": "https://github.com/akshaymittal143/CloudyBot-DevOps-AI",
+  "summary": "一个面向DevOps问答的对话助手，展示LLM在云与DevOps领域的应用。",
+  "highlights": [
+    "基于Python构建的DevOps AI聊天机器人",
+    "集成HuggingFace与OpenAI模型",
+    "面向学生演示LLM的实际应用"
+  ],
+  "tags": [
+    "ai",
+    "chatbot",
+    "devops",
+    "llm",
+    "huggingface",
+    "openai",
+    "python",
+    "conversational-ai"
+  ],
+  "relevance_score": 8,
+  "score_reason": "直接展示LLM在DevOps问答领域的实际应用",
+  "author": "akshaymittal143",
+  "published_at": "2025-04-16T02:07:17Z",
+  "fetched_at": "2026-12-04T16:42:35.837841+00:00",
+  "status": "draft",
+  "category": "tool",
+  "channels": [
+    "telegram",
+    "feishu"
+  ],
+  "slug": "akshaymittal143-cloudybot-devops-ai"
+}

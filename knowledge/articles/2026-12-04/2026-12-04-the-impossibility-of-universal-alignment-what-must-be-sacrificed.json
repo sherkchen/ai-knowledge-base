@@ -1,0 +1,34 @@
+{
+  "id": "rss-20261204-023",
+  "title": "The Impossibility of Universal Alignment: What Must be Sacrificed?",
+  "source": "rss_feed",
+  "source_url": "https://arxiv.org/abs/2612.04420",
+  "summary": "通用AI对齐无法同时满足所有理想性质，需在多主体交互中权衡取舍，并依赖系统级安全机制。",
+  "highlights": [
+    "对齐应视为多主体持续交互与修订过程，而非固定目标。",
+    "社会选择与重复训练模型的不可行性结果揭示根本权衡。",
+    "倡导容忍对齐失败的系统级安全机制及五项多智能体研究挑战。"
+  ],
+  "tags": [
+    "ai alignment",
+    "impossibility",
+    "multiagent systems",
+    "safety",
+    "social choice",
+    "trade-offs",
+    "arxiv",
+    "agents"
+  ],
+  "relevance_score": 9,
+  "score_reason": "直接讨论AI对齐、多智能体与安全核心问题",
+  "author": "Amit Sarker, Shlomo Zilberstein, Moumita Choudhury, Mason Nakamura, Saaduddin Mahmud",
+  "published_at": "Fri, 04 Dec 2026 00:00:00 -0500",
+  "fetched_at": "2026-12-04T16:42:35.837963+00:00",
+  "status": "draft",
+  "category": "paper",
+  "channels": [
+    "telegram",
+    "feishu"
+  ],
+  "slug": "the-impossibility-of-universal-alignment-what-must-be-sacrificed"
+}

@@ -1,0 +1,34 @@
+{
+  "id": "rss-20261204-029",
+  "title": "TURF: Outcome-Grounded Uncertainty Quantification for Tool-Interacting LLM Agents",
+  "source": "rss_feed",
+  "source_url": "https://arxiv.org/abs/2612.04571",
+  "summary": "TURF方法通过多次工具执行结果差异与语义分歧，无训练评估LLM智能体任务失败风险。",
+  "highlights": [
+    "TURF无需训练，融合执行结果分散度与最终响应语义分歧评估失败风险。",
+    "支持TURF-Fixed固定采样和TURF-Adaptive贝叶斯早停两种策略。",
+    "在4个工具环境、3个LLM骨干上评估，TURF-Fixed AUROC超最强基线SGD 5.14个百分点。"
+  ],
+  "tags": [
+    "uncertainty quantification",
+    "llm agents",
+    "tool use",
+    "risk assessment",
+    "trajectory sampling",
+    "failure detection",
+    "bayesian stopping",
+    "arxiv"
+  ],
+  "relevance_score": 9,
+  "score_reason": "直接研究工具交互LLM智能体的不确定性量化。",
+  "author": "Tianhao Wang, Yuzhe Ou, Feng Chen",
+  "published_at": "Fri, 04 Dec 2026 00:00:00 -0500",
+  "fetched_at": "2026-12-04T16:42:35.838029+00:00",
+  "status": "draft",
+  "category": "paper",
+  "channels": [
+    "telegram",
+    "feishu"
+  ],
+  "slug": "turf-outcome-grounded-uncertainty-quantification-for-tool-interacting-llm-agents"
+}

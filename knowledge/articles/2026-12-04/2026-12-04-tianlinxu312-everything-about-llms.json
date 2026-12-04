@@ -1,0 +1,32 @@
+{
+  "id": "github-20261204-001",
+  "title": "tianlinxu312/Everything-about-LLMs",
+  "source": "github_trending",
+  "source_url": "https://github.com/tianlinxu312/Everything-about-LLMs",
+  "summary": "一个持续更新的LLM与生成式AI知识库，涵盖当前发展中有趣且必要的主题。",
+  "highlights": [
+    "覆盖LLM与生成式AI当前发展的关键主题",
+    "以Jupyter Notebook形式逐步新增内容",
+    "社区关注197星，持续完善中"
+  ],
+  "tags": [
+    "llm",
+    "generative-ai",
+    "jupyter-notebook",
+    "knowledge-base",
+    "tutorial",
+    "deep-learning"
+  ],
+  "relevance_score": 9,
+  "score_reason": "LLM与生成式AI主题直接相关的教育资源",
+  "author": "tianlinxu312",
+  "published_at": "2023-07-26T10:14:46Z",
+  "fetched_at": "2026-12-04T16:42:35.835297+00:00",
+  "status": "draft",
+  "category": "research",
+  "channels": [
+    "telegram",
+    "feishu"
+  ],
+  "slug": "tianlinxu312-everything-about-llms"
+}

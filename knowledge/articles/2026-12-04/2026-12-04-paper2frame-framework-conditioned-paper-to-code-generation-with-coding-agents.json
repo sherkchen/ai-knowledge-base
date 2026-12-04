@@ -1,0 +1,33 @@
+{
+  "id": "rss-20261204-035",
+  "title": "Paper2Frame: Framework-Conditioned Paper-to-Code Generation with Coding Agents",
+  "source": "rss_feed",
+  "source_url": "https://arxiv.org/abs/2612.04688",
+  "summary": "提出Paper2Frame，通过定位框架扩展点与可复用组件将论文算法实现到共享框架，并用FrameJudge评估运行成功、算法准确性与框架忠实度。",
+  "highlights": [
+    "Paper2Frame通过构建框架扩展点与可复用组件映射，实现论文到框架内代码生成",
+    "FrameJudge从论文和框架分别制定评分标准，评估运行成功、算法准确性和框架忠实度",
+    "在三个联邦学习框架上12篇论文评测，运行成功率94-100%，算法分0.92-0.99"
+  ],
+  "tags": [
+    "paper2frame",
+    "llm agents",
+    "code generation",
+    "framework",
+    "federated learning",
+    "research",
+    "arxiv"
+  ],
+  "relevance_score": 10,
+  "score_reason": "LLM编码智能体论文到代码生成高度相关",
+  "author": "Sungmin Kang, Seok-Ju Hahn, Zhengzhong Tu, Kibaek Kim",
+  "published_at": "Fri, 04 Dec 2026 00:00:00 -0500",
+  "fetched_at": "2026-12-04T16:42:35.838095+00:00",
+  "status": "draft",
+  "category": "paper",
+  "channels": [
+    "telegram",
+    "feishu"
+  ],
+  "slug": "paper2frame-framework-conditioned-paper-to-code-generation-with-coding-agents"
+}

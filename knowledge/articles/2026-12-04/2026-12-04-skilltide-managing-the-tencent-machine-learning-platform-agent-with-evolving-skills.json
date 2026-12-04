@@ -1,0 +1,34 @@
+{
+  "id": "rss-20261204-024",
+  "title": "SKILLTIDE: Managing the Tencent Machine Learning Platform Agent with Evolving Skills",
+  "source": "rss_feed",
+  "source_url": "https://arxiv.org/abs/2612.04441",
+  "summary": "腾讯SkillTide管理ML平台Agent，基于生产反馈进化技能，缺陷率从15.29%降至3.05%。",
+  "highlights": [
+    "证据驱动案例构建，从多轮会话恢复任务边界并判断完成",
+    "受治理的技能进化，标准化结构并局部修正技能规范与代码",
+    "持续评估回放只读任务和模拟状态变更任务，检测回归"
+  ],
+  "tags": [
+    "llm-agent",
+    "skill-evolution",
+    "production-feedback",
+    "mlops",
+    "tencent",
+    "continual-evaluation",
+    "case-construction",
+    "arxiv"
+  ],
+  "relevance_score": 10,
+  "score_reason": "LLM Agent技能管理生产部署，高度相关",
+  "author": "Xiaokai Zhou, Qihang He, Keyao Ding, Zhongtao He, Yiwu Ren, Xirui Li, Yang Li, Peng Chen, James Cheng, Xiao Yan, Jiawei Jiang",
+  "published_at": "Fri, 04 Dec 2026 00:00:00 -0500",
+  "fetched_at": "2026-12-04T16:42:35.837974+00:00",
+  "status": "draft",
+  "category": "paper",
+  "channels": [
+    "telegram",
+    "feishu"
+  ],
+  "slug": "skilltide-managing-the-tencent-machine-learning-platform-agent-with-evolving-skills"
+}

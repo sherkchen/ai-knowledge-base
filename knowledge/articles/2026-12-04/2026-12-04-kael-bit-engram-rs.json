@@ -1,0 +1,33 @@
+{
+  "id": "github-20261204-010",
+  "title": "kael-bit/engram-rs",
+  "source": "github_trending",
+  "source_url": "https://github.com/kael-bit/engram-rs",
+  "summary": "为AI代理设计的记忆引擎，融合时间衰减与主题树，支持混合搜索和LLM整合，单Rust二进制。",
+  "highlights": [
+    "三层时间衰减/晋升机制管理记忆",
+    "自组织主题树实现空间轴组织",
+    "提供混合搜索与LLM整合，作为MCP服务器运行"
+  ],
+  "tags": [
+    "memory-engine",
+    "ai-agents",
+    "rust",
+    "mcp-server",
+    "sqlite",
+    "llm",
+    "hybrid-search"
+  ],
+  "relevance_score": 9,
+  "score_reason": "直接面向AI代理记忆，集成LLM与MCP，高度相关",
+  "author": "kael-bit",
+  "published_at": "2026-02-24T12:48:56Z",
+  "fetched_at": "2026-12-04T16:42:35.837831+00:00",
+  "status": "draft",
+  "category": "tool",
+  "channels": [
+    "telegram",
+    "feishu"
+  ],
+  "slug": "kael-bit-engram-rs"
+}

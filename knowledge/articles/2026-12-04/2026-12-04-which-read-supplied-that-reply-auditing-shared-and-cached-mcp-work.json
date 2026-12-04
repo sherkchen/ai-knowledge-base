@@ -1,0 +1,34 @@
+{
+  "id": "rss-20261204-031",
+  "title": "Which Read Supplied That Reply? Auditing Shared and Cached MCP Work",
+  "source": "rss_feed",
+  "source_url": "https://arxiv.org/abs/2612.04590",
+  "summary": "论文审计MCP工作流中共享与缓存回复来源，区分请求发起、执行与结果接收角色，分析追踪工具记录能力。",
+  "highlights": [
+    "区分请求发起、实际执行与结果接收三类审计角色",
+    "原生追踪可恢复委托，但缓存标志混淆共享等待与发起者",
+    "FastMCP中生产者引用可存活缓存路径，写入历史可识别填充"
+  ],
+  "tags": [
+    "mcp",
+    "audit",
+    "tracing",
+    "cache",
+    "provenance",
+    "agents",
+    "tool-call",
+    "fastmcp"
+  ],
+  "relevance_score": 9,
+  "score_reason": "MCP是AI Agent工具交互协议，论文审计其缓存与共享追踪归属，高度相关",
+  "author": "Jie Pan, Weicheng Wang",
+  "published_at": "Fri, 04 Dec 2026 00:00:00 -0500",
+  "fetched_at": "2026-12-04T16:42:35.838051+00:00",
+  "status": "draft",
+  "category": "paper",
+  "channels": [
+    "telegram",
+    "feishu"
+  ],
+  "slug": "which-read-supplied-that-reply-auditing-shared-and-cached-mcp-work"
+}

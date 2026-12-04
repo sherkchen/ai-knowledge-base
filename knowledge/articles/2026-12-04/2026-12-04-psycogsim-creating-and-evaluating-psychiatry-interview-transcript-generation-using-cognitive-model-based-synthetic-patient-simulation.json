@@ -1,0 +1,33 @@
+{
+  "id": "rss-20261204-036",
+  "title": "PsyCogSim: Creating and Evaluating Psychiatry Interview Transcript Generation using Cognitive Model based Synthetic Patient Simulation",
+  "source": "rss_feed",
+  "source_url": "https://arxiv.org/abs/2612.04775",
+  "summary": "PsyCogSim多智能体系统用CBT认知模型生成精神科访谈，评估显示多数维度优于无模型对照。",
+  "highlights": [
+    "基于CBT认知模型的多智能体精神科访谈合成系统",
+    "在11个评估维度中10个维度优于无认知模型条件",
+    "基准对比显示优于PsyCo Diagnosis和NPR转录"
+  ],
+  "tags": [
+    "llm",
+    "agent",
+    "simulation",
+    "psychiatry",
+    "cognitive-model",
+    "evaluation",
+    "multi-agent"
+  ],
+  "relevance_score": 9,
+  "score_reason": "涉及LLM多智能体模拟与评估，AI核心主题",
+  "author": "Akshaj Sachdeva, Jeffrey LeDue, Federico Bolanos, Joseph Tham, Timothy H. Murphy",
+  "published_at": "Fri, 04 Dec 2026 00:00:00 -0500",
+  "fetched_at": "2026-12-04T16:42:35.838106+00:00",
+  "status": "draft",
+  "category": "paper",
+  "channels": [
+    "telegram",
+    "feishu"
+  ],
+  "slug": "psycogsim-creating-and-evaluating-psychiatry-interview-transcript-generation-using-cognitive-model-based-synthetic-patient-simulation"
+}

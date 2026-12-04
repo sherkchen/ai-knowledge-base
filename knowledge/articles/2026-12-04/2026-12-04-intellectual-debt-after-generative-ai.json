@@ -1,0 +1,32 @@
+{
+  "id": "rss-20261204-021",
+  "title": "Intellectual Debt After Generative AI",
+  "source": "rss_feed",
+  "source_url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+  "summary": "文章探讨生成式AI带来的智力债务：AI生成内容掩盖理解缺失，长期积累系统性风险。",
+  "highlights": [
+    "生成式AI使人在不理解底层逻辑的情况下快速产出，积累“智力债务”",
+    "与传统技术债务类比，但AI可能导致更深层的认知外包与理解缺失",
+    "呼吁在AI时代保持批判性思维与知识消化，避免长期风险"
+  ],
+  "tags": [
+    "generative-ai",
+    "intellectual-debt",
+    "llm",
+    "ai-ethics",
+    "critical-thinking",
+    "knowledge-management"
+  ],
+  "relevance_score": 9,
+  "score_reason": "直接讨论生成式AI对认知与知识体系的影响",
+  "author": "theanonymousone",
+  "published_at": "Fri, 04 Dec 2026 07:24:44 +0000",
+  "fetched_at": "2026-12-04T16:42:35.837943+00:00",
+  "status": "draft",
+  "category": "news",
+  "channels": [
+    "telegram",
+    "feishu"
+  ],
+  "slug": "intellectual-debt-after-generative-ai"
+}

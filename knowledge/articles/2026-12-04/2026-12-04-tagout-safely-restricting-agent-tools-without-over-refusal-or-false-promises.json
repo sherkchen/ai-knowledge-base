@@ -1,0 +1,33 @@
+{
+  "id": "rss-20261204-026",
+  "title": "TagOut: Safely Restricting Agent Tools Without Over-Refusal or False Promises",
+  "source": "rss_feed",
+  "source_url": "https://arxiv.org/abs/2612.04470",
+  "summary": "TagOut提出无需训练的防御方法，在运行时限制代理工具并更新提示，避免过度拒绝与虚假承诺。",
+  "highlights": [
+    "TagOut是无需训练的防御，强制执行单一允许工具列表",
+    "移除受限工具定义并添加重定向提示，说明不可用及替代帮助",
+    "在三个智能体领域实现零受限调用，并减少OR-Bench-Hard误拒"
+  ],
+  "tags": [
+    "ai agents",
+    "tool restriction",
+    "llm safety",
+    "over-refusal",
+    "false promises",
+    "training-free defense",
+    "arxiv"
+  ],
+  "relevance_score": 10,
+  "score_reason": "直接针对AI代理工具限制与LLM安全问题，属于高度相关研究。",
+  "author": "Sudhanshu Jaiswal",
+  "published_at": "Fri, 04 Dec 2026 00:00:00 -0500",
+  "fetched_at": "2026-12-04T16:42:35.837996+00:00",
+  "status": "draft",
+  "category": "paper",
+  "channels": [
+    "telegram",
+    "feishu"
+  ],
+  "slug": "tagout-safely-restricting-agent-tools-without-over-refusal-or-false-promises"
+}
