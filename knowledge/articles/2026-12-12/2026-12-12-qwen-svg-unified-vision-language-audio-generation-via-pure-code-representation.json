@@ -1,0 +1,34 @@
+{
+  "id": "rss-20261212-025",
+  "title": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
+  "source": "rss_feed",
+  "source_url": "https://arxiv.org/abs/2612.15631",
+  "summary": "提出Qwen-SVG，以可执行代码统一表示文本、图像、视频与音频，通过单一代码生成框架完成九类多模态任务。",
+  "highlights": [
+    "用可执行代码作为共享表示，缩小视觉、语言与音频间的语义差距",
+    "提出CodeLanguage、CodeImage、CodeVideo和CodeAudio统一多模态生成",
+    "基于修改离散余弦变换的CodeAudio经JavaScript渲染器合成音频"
+  ],
+  "tags": [
+    "multimodal generation",
+    "code representation",
+    "qwen-svg",
+    "text-to-image",
+    "text-to-video",
+    "audio synthesis",
+    "arxiv paper",
+    "unified model"
+  ],
+  "relevance_score": 10,
+  "score_reason": "多模态统一生成，涉及语言模型和视觉音频生成，高度相关",
+  "author": "Zekai Zhang, Yanran Zhang, Shengming Yin, Kun Yan, Xiao Xu, Dayiheng Liu, Bo Zheng, Chenfei Wu",
+  "published_at": "Fri, 11 Dec 2026 00:00:00 -0500",
+  "fetched_at": "2026-12-12T01:09:08.693135+00:00",
+  "status": "draft",
+  "category": "paper",
+  "channels": [
+    "telegram",
+    "feishu"
+  ],
+  "slug": "qwen-svg-unified-vision-language-audio-generation-via-pure-code-representation"
+}

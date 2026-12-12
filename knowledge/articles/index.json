@@ -2116,6 +2116,114 @@
       "fetched_at": "2026-12-04T16:42:35.838095+00:00"
     },
     {
+      "id": "github-20261212-004",
+      "title": "sinanuozdemir/oreilly-llm-rl-alignment",
+      "category": "other",
+      "slug": "sinanuozdemir-oreilly-llm-rl-alignment",
+      "relevance_score": 10,
+      "status": "draft",
+      "fetched_at": "2026-12-12T01:09:08.693005+00:00"
+    },
+    {
+      "id": "github-20261212-006",
+      "title": "Md-Emon-Hasan/MediGenius",
+      "category": "tool",
+      "slug": "md-emon-hasan-medigenius",
+      "relevance_score": 10,
+      "status": "draft",
+      "fetched_at": "2026-12-12T01:09:08.693017+00:00"
+    },
+    {
+      "id": "github-20261212-008",
+      "title": "mchittineni/ultimate-ai-engineering-guide",
+      "category": "other",
+      "slug": "mchittineni-ultimate-ai-engineering-guide",
+      "relevance_score": 10,
+      "status": "draft",
+      "fetched_at": "2026-12-12T01:09:08.693029+00:00"
+    },
+    {
+      "id": "github-20261212-012",
+      "title": "ankitsharma-tech/Polyagent-Research-Intelligence",
+      "category": "tool",
+      "slug": "ankitsharma-tech-polyagent-research-intelligence",
+      "relevance_score": 10,
+      "status": "draft",
+      "fetched_at": "2026-12-12T01:09:08.693055+00:00"
+    },
+    {
+      "id": "github-20261212-013",
+      "title": "BjornMelin/polyagent-research-intelligence",
+      "category": "framework",
+      "slug": "bjornmelin-polyagent-research-intelligence",
+      "relevance_score": 10,
+      "status": "draft",
+      "fetched_at": "2026-12-12T01:09:08.693060+00:00"
+    },
+    {
+      "id": "rss-20261212-020",
+      "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
+      "category": "paper",
+      "slug": "evolution-strategies-at-scale-llm-fine-tuning-beyond-reinforcement-learning",
+      "relevance_score": 10,
+      "status": "draft",
+      "fetched_at": "2026-12-12T01:09:08.693096+00:00"
+    },
+    {
+      "id": "rss-20261212-025",
+      "title": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
+      "category": "paper",
+      "slug": "qwen-svg-unified-vision-language-audio-generation-via-pure-code-representation",
+      "relevance_score": 10,
+      "status": "draft",
+      "fetched_at": "2026-12-12T01:09:08.693135+00:00"
+    },
+    {
+      "id": "rss-20261212-027",
+      "title": "Harness/Model Co-Design at the Architectural Level via Programmable Latent Context",
+      "category": "paper",
+      "slug": "harness-model-co-design-at-the-architectural-level-via-programmable-latent-context",
+      "relevance_score": 10,
+      "status": "draft",
+      "fetched_at": "2026-12-12T01:09:08.693146+00:00"
+    },
+    {
+      "id": "rss-20261212-030",
+      "title": "Personal Agent Market with Verification",
+      "category": "paper",
+      "slug": "personal-agent-market-with-verification",
+      "relevance_score": 10,
+      "status": "draft",
+      "fetched_at": "2026-12-12T01:09:08.693165+00:00"
+    },
+    {
+      "id": "rss-20261212-031",
+      "title": "Beyond Debate Collapse: Evidential Aggregation in Multi-Agent Debate under Epistemic Uncertainty",
+      "category": "paper",
+      "slug": "beyond-debate-collapse-evidential-aggregation-in-multi-agent-debate-under-epistemic-uncertainty",
+      "relevance_score": 10,
+      "status": "draft",
+      "fetched_at": "2026-12-12T01:09:08.693170+00:00"
+    },
+    {
+      "id": "rss-20261212-032",
+      "title": "Agentic Skill Attribution via Causal Graph Discovery",
+      "category": "paper",
+      "slug": "agentic-skill-attribution-via-causal-graph-discovery",
+      "relevance_score": 10,
+      "status": "draft",
+      "fetched_at": "2026-12-12T01:09:08.693176+00:00"
+    },
+    {
+      "id": "rss-20261212-033",
+      "title": "Can Weight-Space Programming Misalign LLMs?",
+      "category": "paper",
+      "slug": "can-weight-space-programming-misalign-llms",
+      "relevance_score": 10,
+      "status": "draft",
+      "fetched_at": "2026-12-12T01:09:08.693181+00:00"
+    },
+    {
       "id": "github-20260616-001",
       "title": "nitefood/ai-bash",
       "category": "tool",
@@ -5365,6 +5473,150 @@
       "fetched_at": "2026-12-04T16:42:35.838106+00:00"
     },
     {
+      "id": "github-20261212-001",
+      "title": "shibing624/ai-paper-analysis",
+      "category": "research",
+      "slug": "shibing624-ai-paper-analysis",
+      "relevance_score": 9,
+      "status": "draft",
+      "fetched_at": "2026-12-12T01:09:08.692030+00:00"
+    },
+    {
+      "id": "github-20261212-002",
+      "title": "nitefood/ai-bash",
+      "category": "tool",
+      "slug": "nitefood-ai-bash",
+      "relevance_score": 9,
+      "status": "draft",
+      "fetched_at": "2026-12-12T01:09:08.692986+00:00"
+    },
+    {
+      "id": "github-20261212-003",
+      "title": "ruankie/ecrivai",
+      "category": "tool",
+      "slug": "ruankie-ecrivai",
+      "relevance_score": 9,
+      "status": "draft",
+      "fetched_at": "2026-12-12T01:09:08.692997+00:00"
+    },
+    {
+      "id": "github-20261212-009",
+      "title": "ythx-101/x-profile-analyzer",
+      "category": "tool",
+      "slug": "ythx-101-x-profile-analyzer",
+      "relevance_score": 9,
+      "status": "draft",
+      "fetched_at": "2026-12-12T01:09:08.693038+00:00"
+    },
+    {
+      "id": "github-20261212-010",
+      "title": "kael-bit/engram-rs",
+      "category": "tool",
+      "slug": "kael-bit-engram-rs",
+      "relevance_score": 9,
+      "status": "draft",
+      "fetched_at": "2026-12-12T01:09:08.693045+00:00"
+    },
+    {
+      "id": "github-20261212-014",
+      "title": "richer-richard/socratic-council",
+      "category": "tool",
+      "slug": "richer-richard-socratic-council",
+      "relevance_score": 9,
+      "status": "draft",
+      "fetched_at": "2026-12-12T01:09:08.693067+00:00"
+    },
+    {
+      "id": "github-20261212-017",
+      "title": "billy-enrizky/crewai-research-assistant",
+      "category": "tool",
+      "slug": "billy-enrizky-crewai-research-assistant",
+      "relevance_score": 9,
+      "status": "draft",
+      "fetched_at": "2026-12-12T01:09:08.693081+00:00"
+    },
+    {
+      "id": "github-20261212-018",
+      "title": "techsaurabh-394/ai-engineer-roadmap",
+      "category": "other",
+      "slug": "techsaurabh-394-ai-engineer-roadmap",
+      "relevance_score": 9,
+      "status": "draft",
+      "fetched_at": "2026-12-12T01:09:08.693086+00:00"
+    },
+    {
+      "id": "github-20261212-019",
+      "title": "c1t1zen1/markgitup-research-desk",
+      "category": "tool",
+      "slug": "c1t1zen1-markgitup-research-desk",
+      "relevance_score": 9,
+      "status": "draft",
+      "fetched_at": "2026-12-12T01:09:08.693091+00:00"
+    },
+    {
+      "id": "rss-20261212-022",
+      "title": "OpenFace – A permanent archive for open-source AI models",
+      "category": "tool",
+      "slug": "openface-a-permanent-archive-for-open-source-ai-models",
+      "relevance_score": 9,
+      "status": "draft",
+      "fetched_at": "2026-12-12T01:09:08.693111+00:00"
+    },
+    {
+      "id": "rss-20261212-023",
+      "title": "Are Evaluation Outcomes Artifacts of Design Choices? Lessons from Audit Studies of Generative AI Resume Screening",
+      "category": "paper",
+      "slug": "are-evaluation-outcomes-artifacts-of-design-choices-lessons-from-audit-studies-of-generative-ai-resume-screening",
+      "relevance_score": 9,
+      "status": "draft",
+      "fetched_at": "2026-12-12T01:09:08.693121+00:00"
+    },
+    {
+      "id": "rss-20261212-024",
+      "title": "ChEBI2Logic: Natural Language to Logic Translation for Chemical Classification",
+      "category": "paper",
+      "slug": "chebi2logic-natural-language-to-logic-translation-for-chemical-classification",
+      "relevance_score": 9,
+      "status": "draft",
+      "fetched_at": "2026-12-12T01:09:08.693129+00:00"
+    },
+    {
+      "id": "rss-20261212-028",
+      "title": "AI Goes Mainstream: The Scaling Era and the Rise of Generative AI",
+      "category": "paper",
+      "slug": "ai-goes-mainstream-the-scaling-era-and-the-rise-of-generative-ai",
+      "relevance_score": 9,
+      "status": "draft",
+      "fetched_at": "2026-12-12T01:09:08.693154+00:00"
+    },
+    {
+      "id": "rss-20261212-029",
+      "title": "VeriTune: Synthesis-Driven Preference Alignment for LLM-Based RTL Code Generation",
+      "category": "paper",
+      "slug": "veritune-synthesis-driven-preference-alignment-for-llm-based-rtl-code-generation",
+      "relevance_score": 9,
+      "status": "draft",
+      "fetched_at": "2026-12-12T01:09:08.693160+00:00"
+    },
+    {
+      "id": "rss-20261212-036",
+      "title": "MEMO: Memory-Guided Error Momentum for Prompt Optimization in Long-Context Reasoning",
+      "category": "paper",
+      "slug": "memo-memory-guided-error-momentum-for-prompt-optimization-in-long-context-reasoning",
+      "relevance_score": 9,
+      "status": "draft",
+      "fetched_at": "2026-12-12T01:09:08.693201+00:00"
+    },
+    {
+      "id": "rss-20261212-038",
+      "title": "ExperienceReaderBench: Diagnosing Whether Language Models Can Apply Supplied Experience",
+      "category": "paper",
+      "slug": "experiencereaderbench-diagnosing-whether-language-models-can-apply-supplied-experience",
+      "relevance_score": 9,
+      "status": "draft",
+      "fetched_at": "2026-12-12T01:09:08.693213+00:00"
+    },
+    {
       "id": "github-20260616-009",
       "title": "SukritiC/ai-mastery-hub",
       "category": "other",
@@ -6499,6 +6751,69 @@
       "fetched_at": "2026-12-04T16:42:35.838020+00:00"
     },
     {
+      "id": "github-20261212-005",
+      "title": "MADEVAL/AngleCraft",
+      "category": "tool",
+      "slug": "madeval-anglecraft",
+      "relevance_score": 8,
+      "status": "draft",
+      "fetched_at": "2026-12-12T01:09:08.693011+00:00"
+    },
+    {
+      "id": "github-20261212-007",
+      "title": "SpreadSheets600/TidyTabs",
+      "category": "tool",
+      "slug": "spreadsheets600-tidytabs",
+      "relevance_score": 8,
+      "status": "draft",
+      "fetched_at": "2026-12-12T01:09:08.693022+00:00"
+    },
+    {
+      "id": "github-20261212-011",
+      "title": "akshaymittal143/CloudyBot-DevOps-AI",
+      "category": "tool",
+      "slug": "akshaymittal143-cloudybot-devops-ai",
+      "relevance_score": 8,
+      "status": "draft",
+      "fetched_at": "2026-12-12T01:09:08.693050+00:00"
+    },
+    {
+      "id": "github-20261212-015",
+      "title": "rasmurtech/DeepSeekDeepResearch",
+      "category": "tool",
+      "slug": "rasmurtech-deepseekdeepresearch",
+      "relevance_score": 8,
+      "status": "draft",
+      "fetched_at": "2026-12-12T01:09:08.693072+00:00"
+    },
+    {
+      "id": "github-20261212-016",
+      "title": "JacKaL37/TheHardProblem",
+      "category": "research",
+      "slug": "jackal37-thehardproblem",
+      "relevance_score": 8,
+      "status": "draft",
+      "fetched_at": "2026-12-12T01:09:08.693077+00:00"
+    },
+    {
+      "id": "rss-20261212-021",
+      "title": "Ask HN: Technical books for learning AI?",
+      "category": "news",
+      "slug": "ask-hn-technical-books-for-learning-ai",
+      "relevance_score": 8,
+      "status": "draft",
+      "fetched_at": "2026-12-12T01:09:08.693104+00:00"
+    },
+    {
+      "id": "rss-20261212-035",
+      "title": "Does Answer Correctness Mean Knowledge Mastery? LLMs-Assisted Code Annotation for Knowledge Diagnosis",
+      "category": "research",
+      "slug": "does-answer-correctness-mean-knowledge-mastery-llms-assisted-code-annotation-for-knowledge-diagnosis",
+      "relevance_score": 8,
+      "status": "draft",
+      "fetched_at": "2026-12-12T01:09:08.693195+00:00"
+    },
+    {
       "id": "rss-20260616-023",
       "title": "Hyperdimensional computing for structured querying on tabular data embeddings",
       "category": "paper",
@@ -6850,6 +7165,15 @@
       "fetched_at": "2026-12-04T16:42:35.837928+00:00"
     },
     {
+      "id": "rss-20261212-037",
+      "title": "Finding Your Mastery Frontier: Prerequisite Graphs for Shorter Cold-Start Placement on Generated Course Ontologies",
+      "category": "paper",
+      "slug": "finding-your-mastery-frontier-prerequisite-graphs-for-shorter-cold-start-placement-on-generated-course-ontologies",
+      "relevance_score": 7,
+      "status": "draft",
+      "fetched_at": "2026-12-12T01:09:08.693207+00:00"
+    },
+    {
       "id": "rss-20260703-016",
       "title": "Liva AI (YC S25) Is Hiring",
       "category": "other",
@@ -6886,6 +7210,15 @@
       "fetched_at": "2026-11-20T16:44:05.614625+00:00"
     },
     {
+      "id": "rss-20261212-034",
+      "title": "From Stable Semantics to Fine-grained Signals: Hierarchical Semantic Residual Learning for Scalable, Robust and Predictable Recommendation",
+      "category": "paper",
+      "slug": "from-stable-semantics-to-fine-grained-signals-hierarchical-semantic-residual-learning-for-scalable-robust-and-predictable-recommendation",
+      "relevance_score": 6,
+      "status": "draft",
+      "fetched_at": "2026-12-12T01:09:08.693188+00:00"
+    },
+    {
       "id": "rss-20260616-015",
       "title": "History of the Muddy Children Puzzle",
       "category": "paper",
@@ -6920,8 +7253,17 @@
       "relevance_score": 3,
       "status": "draft",
       "fetched_at": "2026-06-26T10:55:22.327694+00:00"
+    },
+    {
+      "id": "rss-20261212-026",
+      "title": "Preference-Guided Algorithms for Multi-objective Boolean Optimisation Problems",
+      "category": "paper",
+      "slug": "preference-guided-algorithms-for-multi-objective-boolean-optimisation-problems",
+      "relevance_score": 2,
+      "status": "draft",
+      "fetched_at": "2026-12-12T01:09:08.693141+00:00"
     }
   ],
-  "total_count": 769,
-  "updated_at": "2026-12-04T16:42:35.847878+00:00"
+  "total_count": 807,
+  "updated_at": "2026-12-12T01:09:08.698720+00:00"
 }

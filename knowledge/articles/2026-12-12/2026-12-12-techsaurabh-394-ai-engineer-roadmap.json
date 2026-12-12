@@ -1,0 +1,33 @@
+{
+  "id": "github-20261212-018",
+  "title": "techsaurabh-394/ai-engineer-roadmap",
+  "source": "github_trending",
+  "source_url": "https://github.com/techsaurabh-394/ai-engineer-roadmap",
+  "summary": "免费AI工程师路线图，覆盖144个主题，包含RAG、LLM、智能体、MCP、微调、推理模型与生产级AI等内容。",
+  "highlights": [
+    "涵盖144个初学者友好主题，包括RAG、LLM、智能体、MCP",
+    "提供可离线运行的Python示例、图表与面试题",
+    "涉及微调、推理模型、Agent沙箱与生产级AI"
+  ],
+  "tags": [
+    "ai-engineer",
+    "roadmap",
+    "rag",
+    "llm",
+    "agents",
+    "mcp",
+    "fine-tuning"
+  ],
+  "relevance_score": 9,
+  "score_reason": "直接覆盖LLM、RAG、智能体与微调等核心AI工程主题",
+  "author": "techsaurabh-394",
+  "published_at": "2026-10-22T06:11:50Z",
+  "fetched_at": "2026-12-12T01:09:08.693086+00:00",
+  "status": "draft",
+  "category": "other",
+  "channels": [
+    "telegram",
+    "feishu"
+  ],
+  "slug": "techsaurabh-394-ai-engineer-roadmap"
+}

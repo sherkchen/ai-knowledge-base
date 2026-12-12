@@ -1,0 +1,34 @@
+{
+  "id": "rss-20261212-027",
+  "title": "Harness/Model Co-Design at the Architectural Level via Programmable Latent Context",
+  "source": "rss_feed",
+  "source_url": "https://arxiv.org/abs/2612.15697",
+  "summary": "提出架构级Harness/Model协同设计，用可编程潜在上下文将任意信息写入嵌入、残差或KV，显著减少token并保持性能。",
+  "highlights": [
+    "提出可编程潜在上下文Activation Contexts，将任意信息编码为输入嵌入、隐藏残差或KV对。",
+    "模型冻结仅训练输入，检索问答以少9-19倍token达到或超过文本精度。",
+    "多智能体合成中读取子代理轨迹，DeepMath-103K正确率86.6%，优于文本方法。"
+  ],
+  "tags": [
+    "agent harness",
+    "activation contexts",
+    "latent context",
+    "model co-design",
+    "context compression",
+    "multi-agent systems",
+    "llm",
+    "arxiv"
+  ],
+  "relevance_score": 10,
+  "score_reason": "涉及LLM智能体架构、上下文压缩与多智能体协同，高度相关",
+  "author": "Amadou Latyr Ngom, Tim Kraska",
+  "published_at": "Fri, 11 Dec 2026 00:00:00 -0500",
+  "fetched_at": "2026-12-12T01:09:08.693146+00:00",
+  "status": "draft",
+  "category": "paper",
+  "channels": [
+    "telegram",
+    "feishu"
+  ],
+  "slug": "harness-model-co-design-at-the-architectural-level-via-programmable-latent-context"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "rss-20261212-021",
+  "title": "Ask HN: Technical books for learning AI?",
+  "source": "rss_feed",
+  "source_url": "https://news.ycombinator.com/item?id=50854831",
+  "summary": "HN用户寻求学习AI的技术书籍推荐，希望深入数学细节。",
+  "highlights": [
+    "Hacker News讨论帖，获得105分和77条评论",
+    "用户希望推荐深入数学细节的AI书籍或论文",
+    "适合希望系统学习AI技术基础的人参考"
+  ],
+  "tags": [
+    "ai",
+    "books",
+    "machine-learning",
+    "mathematics",
+    "learning",
+    "recommendations",
+    "hacker-news"
+  ],
+  "relevance_score": 8,
+  "score_reason": "直接寻求AI学习书籍，与AI教育高度相关",
+  "author": "Hack3r1729",
+  "published_at": "Fri, 11 Dec 2026 15:57:15 +0000",
+  "fetched_at": "2026-12-12T01:09:08.693104+00:00",
+  "status": "draft",
+  "category": "news",
+  "channels": [
+    "telegram",
+    "feishu"
+  ],
+  "slug": "ask-hn-technical-books-for-learning-ai"
+}

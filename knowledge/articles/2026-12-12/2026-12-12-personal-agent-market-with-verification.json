@@ -1,0 +1,34 @@
+{
+  "id": "rss-20261212-030",
+  "title": "Personal Agent Market with Verification",
+  "source": "rss_feed",
+  "source_url": "https://arxiv.org/abs/2612.15861",
+  "summary": "研究个人AI代理市场中验证机制，结合情境匹配、反向评分与验收支付恢复可行交易，并在LLM软件修复等任务中评估。",
+  "highlights": [
+    "提出验收或有采购市场，结合情境匹配、反向评分与验证缩小支付与意愿差距。",
+    "在语言模型软件修复中，情境匹配可找回专家，但输出截断使交付成为努力比较核心。",
+    "重复市场模拟显示保守评分降低危害，但新进入者准入较弱，定向资格改善进入却带来净盈余成本。"
+  ],
+  "tags": [
+    "personal agents",
+    "verification",
+    "market design",
+    "llm",
+    "software repair",
+    "mechanism design",
+    "multi-agent systems",
+    "procurement"
+  ],
+  "relevance_score": 10,
+  "score_reason": "直接研究个人AI代理市场与LLM验证机制，高度相关。",
+  "author": "Tong Zhang, Yijing Peng, Yun Peng, Tao Xie",
+  "published_at": "Fri, 11 Dec 2026 00:00:00 -0500",
+  "fetched_at": "2026-12-12T01:09:08.693165+00:00",
+  "status": "draft",
+  "category": "paper",
+  "channels": [
+    "telegram",
+    "feishu"
+  ],
+  "slug": "personal-agent-market-with-verification"
+}

@@ -1,0 +1,34 @@
+{
+  "id": "rss-20261212-029",
+  "title": "VeriTune: Synthesis-Driven Preference Alignment for LLM-Based RTL Code Generation",
+  "source": "rss_feed",
+  "source_url": "https://arxiv.org/abs/2612.15841",
+  "summary": "VeriTune框架通过综合引擎反馈偏好对齐，提升LLM生成可综合RTL代码的通过率。",
+  "highlights": [
+    "首个以综合驱动偏好对齐的LLM RTL代码生成框架",
+    "利用综合引擎二元通过/失败反馈，学习避免不可综合结构",
+    "在三个开源LLM上验证，综合通过率最高达96.0%和98.7%"
+  ],
+  "tags": [
+    "llm",
+    "rtl",
+    "code generation",
+    "preference alignment",
+    "synthesis",
+    "verilog",
+    "hardware design",
+    "fine-tuning"
+  ],
+  "relevance_score": 9,
+  "score_reason": "LLM代码生成与偏好对齐，高度相关",
+  "author": "Saeid Rajabi, Chengmo Yang, Satwik Patnaik",
+  "published_at": "Fri, 11 Dec 2026 00:00:00 -0500",
+  "fetched_at": "2026-12-12T01:09:08.693160+00:00",
+  "status": "draft",
+  "category": "paper",
+  "channels": [
+    "telegram",
+    "feishu"
+  ],
+  "slug": "veritune-synthesis-driven-preference-alignment-for-llm-based-rtl-code-generation"
+}

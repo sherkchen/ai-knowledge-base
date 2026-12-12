@@ -1,0 +1,33 @@
+{
+  "id": "rss-20261212-024",
+  "title": "ChEBI2Logic: Natural Language to Logic Translation for Chemical Classification",
+  "source": "rss_feed",
+  "source_url": "https://arxiv.org/abs/2612.15625",
+  "summary": "ChEBI2Logic利用多轮LLM提示将ChEBI化学类别自然语言定义自动翻译为一阶逻辑/ASP规则，实现可解释化学分类，并在367类上取得较C3PO更高F1。",
+  "highlights": [
+    "使用多轮LLM提示与反馈循环自动生成并验证逻辑定义",
+    "支持FOL(TPTP)与ASP(gringo)两种语法，模块化且平台无关",
+    "在367个ChEBI类别上优于C3PO，宏F1提升17.4个百分点"
+  ],
+  "tags": [
+    "llm",
+    "logic translation",
+    "chemical classification",
+    "ontology",
+    "first-order logic",
+    "answer set programming",
+    "arxiv"
+  ],
+  "relevance_score": 9,
+  "score_reason": "直接研究LLM生成逻辑规则并进行评估，属AI应用核心",
+  "author": "Aditya Ganesh Khedekar, Simon Fl\\\"ugel, Till Mossakowski",
+  "published_at": "Fri, 11 Dec 2026 00:00:00 -0500",
+  "fetched_at": "2026-12-12T01:09:08.693129+00:00",
+  "status": "draft",
+  "category": "paper",
+  "channels": [
+    "telegram",
+    "feishu"
+  ],
+  "slug": "chebi2logic-natural-language-to-logic-translation-for-chemical-classification"
+}

@@ -1,0 +1,34 @@
+{
+  "id": "rss-20261212-031",
+  "title": "Beyond Debate Collapse: Evidential Aggregation in Multi-Agent Debate under Epistemic Uncertainty",
+  "source": "rss_feed",
+  "source_url": "https://arxiv.org/abs/2612.15896",
+  "summary": "提出EviMAD，用证据理论改进多智能体辩论，避免多数错误导致辩论崩溃，平均准确率提升4%。",
+  "highlights": [
+    "指出辩论崩溃源于标量置信度无法区分认知不确定性与智能体间分歧",
+    "基于Dempster-Shafer理论建模智能体信念与认知冲突",
+    "在六项基准上平均准确率提升4.00%，有效缓解早期错误多数"
+  ],
+  "tags": [
+    "multi-agent debate",
+    "large language models",
+    "dempster-shafer theory",
+    "epistemic uncertainty",
+    "evidential aggregation",
+    "reasoning",
+    "arxiv",
+    "agents"
+  ],
+  "relevance_score": 10,
+  "score_reason": "多智能体LLM推理与证据理论核心方法，高度相关",
+  "author": "Zituo Li, Jianbin Sun, Guangzhou Chen, Qi Song, Kewei Yang, Aitor Soroa, Eneko Agirre",
+  "published_at": "Fri, 11 Dec 2026 00:00:00 -0500",
+  "fetched_at": "2026-12-12T01:09:08.693170+00:00",
+  "status": "draft",
+  "category": "paper",
+  "channels": [
+    "telegram",
+    "feishu"
+  ],
+  "slug": "beyond-debate-collapse-evidential-aggregation-in-multi-agent-debate-under-epistemic-uncertainty"
+}

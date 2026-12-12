@@ -1,0 +1,33 @@
+{
+  "id": "rss-20261212-038",
+  "title": "ExperienceReaderBench: Diagnosing Whether Language Models Can Apply Supplied Experience",
+  "source": "rss_feed",
+  "source_url": "https://arxiv.org/abs/2612.16090",
+  "summary": "基准ERB诊断语言模型能否应用给定经验：384对情境，模型从案例推断规则远弱于直接给规则。",
+  "highlights": [
+    "ERB含128个虚构团队、384对情境，仅一处细节不同即需不同行动。",
+    "GPT-5.2直接给规则解决78.9%，给案例仅34.6%，遵循规则不等于推断规则。",
+    "提供相关案例时最佳模型超90%，但团队原则或摘要下不超过82.6%与65.6%。"
+  ],
+  "tags": [
+    "benchmark",
+    "language agents",
+    "experience reuse",
+    "rule inference",
+    "llm evaluation",
+    "agent memory",
+    "reasoning"
+  ],
+  "relevance_score": 9,
+  "score_reason": "针对LLM智能体经验应用的基准研究，高度相关",
+  "author": "Heng Lu, Gang Liu, Hengtao Wu, Yuxuan Hu, Guoli Ye, Bo Ren, Xie Chen, Jian Xue, Huaming Wang, Jinyu Li",
+  "published_at": "Fri, 11 Dec 2026 00:00:00 -0500",
+  "fetched_at": "2026-12-12T01:09:08.693213+00:00",
+  "status": "draft",
+  "category": "paper",
+  "channels": [
+    "telegram",
+    "feishu"
+  ],
+  "slug": "experiencereaderbench-diagnosing-whether-language-models-can-apply-supplied-experience"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "rss-20261212-035",
+  "title": "Does Answer Correctness Mean Knowledge Mastery? LLMs-Assisted Code Annotation for Knowledge Diagnosis",
+  "source": "rss_feed",
+  "source_url": "https://arxiv.org/abs/2612.15956",
+  "summary": "提出基于LLM的自动知识标注框架，判断编程提交是否真正掌握知识，发现仅38.4%反映目标知识。",
+  "highlights": [
+    "使用LLM双阶段教师-评审流程自动标注43907份提交",
+    "仅38.4%通过测试的提交真正体现目标知识",
+    "帮助教师识别概念盲点与规避策略，支持双重维度评估"
+  ],
+  "tags": [
+    "llm",
+    "code annotation",
+    "knowledge diagnosis",
+    "programming education",
+    "online judge",
+    "automated assessment"
+  ],
+  "relevance_score": 8,
+  "score_reason": "直接应用LLM进行代码知识诊断与自动标注，属于AI教育应用",
+  "author": "Zhizezhang Gao, Jiaqi Liu, Shiming Chen, Yingzhi Zhang, Mohammed Saqr, Ahmed Tlili, Jun Feng",
+  "published_at": "Fri, 11 Dec 2026 00:00:00 -0500",
+  "fetched_at": "2026-12-12T01:09:08.693195+00:00",
+  "status": "draft",
+  "category": "research",
+  "channels": [
+    "telegram",
+    "feishu"
+  ],
+  "slug": "does-answer-correctness-mean-knowledge-mastery-llms-assisted-code-annotation-for-knowledge-diagnosis"
+}

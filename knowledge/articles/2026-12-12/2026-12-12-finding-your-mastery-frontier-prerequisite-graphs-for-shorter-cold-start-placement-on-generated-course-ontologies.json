@@ -1,0 +1,33 @@
+{
+  "id": "rss-20261212-037",
+  "title": "Finding Your Mastery Frontier: Prerequisite Graphs for Shorter Cold-Start Placement on Generated Course Ontologies",
+  "source": "rss_feed",
+  "source_url": "https://arxiv.org/abs/2612.15994",
+  "summary": "研究在生成课程本体上利用前置图进行冷启动定位，提出UMQS方法减少提问次数24%-35%，并支持大规模课程本体生成。",
+  "highlights": [
+    "UMQS通过预期不确定性最小化选题，减少平均提问次数24%-35%",
+    "预修有效释放精度和前沿召回率变化小于0.1个百分点",
+    "课程生成协议支持超单模型上下文语料的本体生成，并融合结构化检查与人工审核"
+  ],
+  "tags": [
+    "adaptive learning",
+    "prerequisite graphs",
+    "cold-start placement",
+    "question selection",
+    "ontology generation",
+    "knowledge tracing",
+    "llm"
+  ],
+  "relevance_score": 7,
+  "score_reason": "涉及自适应学习、知识图与LLM课程生成，相关但应用性强",
+  "author": "Cheng Arn David Goh (Department of Computer Science, University of Toronto)",
+  "published_at": "Fri, 11 Dec 2026 00:00:00 -0500",
+  "fetched_at": "2026-12-12T01:09:08.693207+00:00",
+  "status": "draft",
+  "category": "paper",
+  "channels": [
+    "telegram",
+    "feishu"
+  ],
+  "slug": "finding-your-mastery-frontier-prerequisite-graphs-for-shorter-cold-start-placement-on-generated-course-ontologies"
+}

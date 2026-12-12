@@ -1,0 +1,33 @@
+{
+  "id": "rss-20261212-026",
+  "title": "Preference-Guided Algorithms for Multi-objective Boolean Optimisation Problems",
+  "source": "rss_feed",
+  "source_url": "https://arxiv.org/abs/2612.15677",
+  "summary": "提出基于SAT的多目标布尔优化算法，利用用户偏好和IGD+指标求有限解集，避免枚举全部Pareto前沿，计算更快。",
+  "highlights": [
+    "针对多目标布尔优化问题，提出偏好引导的SAT算法",
+    "使用IGD+指标参数化用户偏好，求解有限规模解集",
+    "相比枚举Pareto前沿的方法显著提升计算速度"
+  ],
+  "tags": [
+    "multi-objective optimization",
+    "boolean optimization",
+    "sat solving",
+    "pareto front",
+    "igd+",
+    "user preferences",
+    "preference-guided algorithms"
+  ],
+  "relevance_score": 2,
+  "score_reason": "属于组合优化与SAT，非AI/LLM/Agent核心",
+  "author": "Manuel G. Carvalho, Vasco Manquinho, Andreia P. Guerreiro",
+  "published_at": "Fri, 11 Dec 2026 00:00:00 -0500",
+  "fetched_at": "2026-12-12T01:09:08.693141+00:00",
+  "status": "draft",
+  "category": "paper",
+  "channels": [
+    "telegram",
+    "feishu"
+  ],
+  "slug": "preference-guided-algorithms-for-multi-objective-boolean-optimisation-problems"
+}

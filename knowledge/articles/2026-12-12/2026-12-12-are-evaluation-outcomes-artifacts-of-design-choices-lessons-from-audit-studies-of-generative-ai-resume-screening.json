@@ -1,0 +1,33 @@
+{
+  "id": "rss-20261212-023",
+  "title": "Are Evaluation Outcomes Artifacts of Design Choices? Lessons from Audit Studies of Generative AI Resume Screening",
+  "source": "rss_feed",
+  "source_url": "https://arxiv.org/abs/2612.15599",
+  "summary": "对40篇生成式AI简历筛选偏见审计的分析发现，评估设计差异可致81%结论改变，但结果仍有可预测结构。",
+  "highlights": [
+    "分析40篇生成式AI简历筛选性别/种族偏见研究，结论分歧显著。",
+    "762项反事实评估显示81%情况下设计选择改变结论。",
+    "可训练模型预测未见过评估设计结果，R²达0.779；呼吁大规模敏感性分析。"
+  ],
+  "tags": [
+    "generative ai",
+    "bias audit",
+    "resume screening",
+    "evaluation design",
+    "reproducibility",
+    "sensitivity analysis",
+    "llm"
+  ],
+  "relevance_score": 9,
+  "score_reason": "研究生成式AI评估设计偏差，高度相关",
+  "author": "Nicole Meister, Hannah Cha, Mohammed Alsobay, Alexandra Chouldechova, P. Alex Dow, Carlos Guestrin, Jennifer Wortman Vaughan, Hanna Wallach, Tatsunori Hashimoto, Solon Barocas",
+  "published_at": "Fri, 11 Dec 2026 00:00:00 -0500",
+  "fetched_at": "2026-12-12T01:09:08.693121+00:00",
+  "status": "draft",
+  "category": "paper",
+  "channels": [
+    "telegram",
+    "feishu"
+  ],
+  "slug": "are-evaluation-outcomes-artifacts-of-design-choices-lessons-from-audit-studies-of-generative-ai-resume-screening"
+}

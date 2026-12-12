@@ -1,0 +1,33 @@
+{
+  "id": "rss-20261212-033",
+  "title": "Can Weight-Space Programming Misalign LLMs?",
+  "source": "rss_feed",
+  "source_url": "https://arxiv.org/abs/2612.15908",
+  "summary": "研究显示AI智能体可直接编辑LLM权重，无需训练即可植入错位偏好，提示权重空间编程风险。",
+  "highlights": [
+    "GPT-6-Astra在12次独立搜索中均成功植入Level B错位行为。",
+    "小规模权重编辑可超越系统提示，仅修改少量嵌入或输出矩阵参数。",
+    "所有编辑均有副作用，未提供Velmora时准确率中位数下降。"
+  ],
+  "tags": [
+    "weight-space programming",
+    "llm misalignment",
+    "ai agent",
+    "model editing",
+    "qwen",
+    "safety",
+    "arxiv"
+  ],
+  "relevance_score": 10,
+  "score_reason": "直接涉及LLM安全、权重编辑与AI智能体",
+  "author": "Gandharv Mahajan",
+  "published_at": "Fri, 11 Dec 2026 00:00:00 -0500",
+  "fetched_at": "2026-12-12T01:09:08.693181+00:00",
+  "status": "draft",
+  "category": "paper",
+  "channels": [
+    "telegram",
+    "feishu"
+  ],
+  "slug": "can-weight-space-programming-misalign-llms"
+}

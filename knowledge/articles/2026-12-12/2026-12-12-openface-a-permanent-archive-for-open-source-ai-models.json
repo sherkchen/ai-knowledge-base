@@ -1,0 +1,33 @@
+{
+  "id": "rss-20261212-022",
+  "title": "OpenFace – A permanent archive for open-source AI models",
+  "source": "rss_feed",
+  "source_url": "https://openface.co/",
+  "summary": "OpenFace 是一个开源 AI 模型永久存档平台，旨在长期保存和提供各类开放模型。",
+  "highlights": [
+    "开源 AI 模型永久存档平台",
+    "保护开放模型免于消失",
+    "HN 上获得 861 分和 176 条评论"
+  ],
+  "tags": [
+    "open-source",
+    "ai-models",
+    "archive",
+    "model-hosting",
+    "preservation",
+    "openface",
+    "hacker-news"
+  ],
+  "relevance_score": 9,
+  "score_reason": "直接涉及开源 AI 模型的保存与托管，对 AI 生态有重要价值",
+  "author": "RachelF",
+  "published_at": "Fri, 11 Dec 2026 08:57:01 +0000",
+  "fetched_at": "2026-12-12T01:09:08.693111+00:00",
+  "status": "draft",
+  "category": "tool",
+  "channels": [
+    "telegram",
+    "feishu"
+  ],
+  "slug": "openface-a-permanent-archive-for-open-source-ai-models"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "rss-20261212-036",
+  "title": "MEMO: Memory-Guided Error Momentum for Prompt Optimization in Long-Context Reasoning",
+  "source": "rss_feed",
+  "source_url": "https://arxiv.org/abs/2612.15968",
+  "summary": "MEMO框架通过错误频率记忆单元聚合误差信号，以动量式频率阈值触发提示更新，优化长上下文推理中的自动提示优化，性能提升1-4%。",
+  "highlights": [
+    "通过错误频率记忆单元聚合单样本反思中的误差信号",
+    "仅在重复错误超过频率阈值时触发提示更新，抑制随机噪声",
+    "在Oolong基准上平均提升1%-4%，优于现有APO方法"
+  ],
+  "tags": [
+    "prompt-optimization",
+    "long-context-reasoning",
+    "error-momentum",
+    "memory",
+    "automatic-prompt-optimization",
+    "llm",
+    "arxiv"
+  ],
+  "relevance_score": 9,
+  "score_reason": "涉及LLM提示优化与长上下文推理，高度相关",
+  "author": "Hang Li, Yichi Zhang, Chenyang Zhu, Anoop Kumar, Daben Liu",
+  "published_at": "Fri, 11 Dec 2026 00:00:00 -0500",
+  "fetched_at": "2026-12-12T01:09:08.693201+00:00",
+  "status": "draft",
+  "category": "paper",
+  "channels": [
+    "telegram",
+    "feishu"
+  ],
+  "slug": "memo-memory-guided-error-momentum-for-prompt-optimization-in-long-context-reasoning"
+}

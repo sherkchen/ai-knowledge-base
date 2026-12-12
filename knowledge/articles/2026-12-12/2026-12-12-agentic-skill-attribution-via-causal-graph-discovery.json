@@ -1,0 +1,34 @@
+{
+  "id": "rss-20261212-032",
+  "title": "Agentic Skill Attribution via Causal Graph Discovery",
+  "source": "rss_feed",
+  "source_url": "https://arxiv.org/abs/2612.15898",
+  "summary": "提出SACD框架，用因果发现归因LLM智能体技能文档，诊断有害块并提升成功率。",
+  "highlights": [
+    "将智能体-环境交互建模为异构图，恢复技能-行为-结果归因路径",
+    "结合技能级与行为级干预数据，缓解观察数据中的混杂因素",
+    "后验诊断去除有害块平均提升成功率20.3%，压缩文本31.5%"
+  ],
+  "tags": [
+    "llm agents",
+    "causal discovery",
+    "skill attribution",
+    "interpretability",
+    "agent skills",
+    "graph models",
+    "interventional data",
+    "benchmark"
+  ],
+  "relevance_score": 10,
+  "score_reason": "直接涉及LLM智能体技能归因与因果发现，核心AI主题",
+  "author": "Yuzhu Mao, Liang Zhao",
+  "published_at": "Fri, 11 Dec 2026 00:00:00 -0500",
+  "fetched_at": "2026-12-12T01:09:08.693176+00:00",
+  "status": "draft",
+  "category": "paper",
+  "channels": [
+    "telegram",
+    "feishu"
+  ],
+  "slug": "agentic-skill-attribution-via-causal-graph-discovery"
+}
