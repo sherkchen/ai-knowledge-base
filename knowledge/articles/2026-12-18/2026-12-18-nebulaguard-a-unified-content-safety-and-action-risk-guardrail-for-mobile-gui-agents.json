@@ -1,0 +1,34 @@
+{
+  "id": "rss-20261218-040",
+  "title": "NebulaGuard: A Unified Content-Safety and Action-Risk Guardrail for Mobile GUI Agents",
+  "source": "rss_feed",
+  "source_url": "https://arxiv.org/abs/2612.27884",
+  "summary": "NebulaGuard为移动GUI智能体提供统一内容安全与行动风险护栏，覆盖执行前意图检查、执行中双重判断与分级处理。",
+  "highlights": [
+    "双保护标签体系涵盖9类行动风险与10类内容安全类别",
+    "自动数据飞轮与多智能体红队生成约30k风险轨迹，GDPO联合优化",
+    "多分类架构与免训练概率校准，行动风险F1达0.979，部署延迟874ms"
+  ],
+  "tags": [
+    "guardrail",
+    "mobile-gui-agents",
+    "content-safety",
+    "action-risk",
+    "llm-agents",
+    "reinforcement-learning",
+    "multi-agent",
+    "safety"
+  ],
+  "relevance_score": 10,
+  "score_reason": "聚焦LLM驱动的GUI智能体安全护栏，含训练与部署，高度相关",
+  "author": "Zhiguo Ding, Zhengyu Wang, Liu Yang, Xiaoyang Zhang, Yang Zhao, Tao Liu, Jin Nie, Xiaolong Wu, Wanpeng Pan",
+  "published_at": "Fri, 18 Dec 2026 00:00:00 -0500",
+  "fetched_at": "2026-12-18T14:43:54.657245+00:00",
+  "status": "draft",
+  "category": "paper",
+  "channels": [
+    "telegram",
+    "feishu"
+  ],
+  "slug": "nebulaguard-a-unified-content-safety-and-action-risk-guardrail-for-mobile-gui-agents"
+}

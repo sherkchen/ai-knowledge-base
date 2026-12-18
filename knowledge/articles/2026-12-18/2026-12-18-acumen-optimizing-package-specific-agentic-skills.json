@@ -1,0 +1,33 @@
+{
+  "id": "rss-20261218-028",
+  "title": "acumen: optimizing package-specific agentic skills",
+  "source": "rss_feed",
+  "source_url": "https://arxiv.org/abs/2612.27552",
+  "summary": "提出acumen框架，迭代量化评估优化特定软件包代理技能，显著提升编码代理任务成功率与技能加载率。",
+  "highlights": [
+    "acumen通过迭代反馈优化包特定代理技能，无需修改模型参数",
+    "优化技能将任务成功率从54%提升至93%，技能加载率从45%提升至85%",
+    "优化效果依赖优化模型，Claude Fable 5.1优于GPT-6 Astra"
+  ],
+  "tags": [
+    "coding agents",
+    "agent skills",
+    "llm",
+    "package-specific",
+    "evaluation",
+    "optimization",
+    "framework"
+  ],
+  "relevance_score": 10,
+  "score_reason": "直接研究编码代理技能优化与评估",
+  "author": "Pau Badia-i-Mompel, Severin Dicks, Tim Treis, Fabian J. Theis, Anshul Kundaje",
+  "published_at": "Fri, 18 Dec 2026 00:00:00 -0500",
+  "fetched_at": "2026-12-18T14:43:54.657144+00:00",
+  "status": "draft",
+  "category": "paper",
+  "channels": [
+    "telegram",
+    "feishu"
+  ],
+  "slug": "acumen-optimizing-package-specific-agentic-skills"
+}

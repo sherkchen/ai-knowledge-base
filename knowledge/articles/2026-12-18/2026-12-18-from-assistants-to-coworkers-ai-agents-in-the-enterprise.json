@@ -1,0 +1,33 @@
+{
+  "id": "rss-20261218-023",
+  "title": "From Assistants to Coworkers: AI Agents in the Enterprise",
+  "source": "rss_feed",
+  "source_url": "https://arxiv.org/abs/2612.27320",
+  "summary": "研究企业AI代理的部署、权限与评估，提出治理框架和Boundary参考代理框架。",
+  "highlights": [
+    "将企业代理定义为在授权下追求部分指定目标并作用于组织系统的代理。",
+    "区分能力、授权与委托三个维度评估企业就绪度。",
+    "提出评估清单及Boundary框架记录权限并检查每个动作。"
+  ],
+  "tags": [
+    "enterprise-ai-agents",
+    "ai-governance",
+    "evaluation",
+    "autonomy",
+    "llm-agents",
+    "agent-framework",
+    "arxiv"
+  ],
+  "relevance_score": 10,
+  "score_reason": "直接研究企业AI代理、权限与评估框架，高度相关。",
+  "author": "Yuchen Ma (Jason), Yue Huang (Jason), Xiaoda Wang (Jason), Shuhang Lin (Jason), Taicheng Guo (Jason), Hai Wang (Jason), Hang Hua (Jason), Fangxu Yu (Jason), Jiefeng Chen (Jason), Yixin Liu (Jason), Kai Zhang (Jason), Haitian Zheng (Jason), Wei Xiong (Jason), Defu Cao (Jason), Yuli Lin (Jason), Yuetai Li (Jason), Paulo Salem (Jason), Romain Froger (Jason), Liangliang Cao (Jason), Swadheen Shukla (Jason), Prakhar Mehrotra (Jason), Daksh Vasistha (Jason), Carl Yang (Jason), Yue Zhao (Jason), Jie Chen (Jason), Enze Xie (Jason), Xin Chen (Jason),  Chien-Sheng (Jason),  Wu, Silvio Savarese, Shafiq Rayhan Joty, Dan Roth, Xiangliang Zhang, Philip S. Yu, Kush Varshney, Stefan Feuerriegel, Michel Galley, Jianfeng Gao",
+  "published_at": "Fri, 18 Dec 2026 00:00:00 -0500",
+  "fetched_at": "2026-12-18T14:43:54.657098+00:00",
+  "status": "draft",
+  "category": "paper",
+  "channels": [
+    "telegram",
+    "feishu"
+  ],
+  "slug": "from-assistants-to-coworkers-ai-agents-in-the-enterprise"
+}

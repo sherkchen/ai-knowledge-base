@@ -1,0 +1,33 @@
+{
+  "id": "github-20261218-005",
+  "title": "sinanuozdemir/oreilly-llm-rl-alignment",
+  "source": "github_trending",
+  "source_url": "https://github.com/sinanuozdemir/oreilly-llm-rl-alignment",
+  "summary": "O'Reilly培训：LLM强化学习对齐，涵盖RLHF、RLAIF、推理LLM及微调实践。",
+  "highlights": [
+    "涵盖RLHF、RLAIF等前沿强化学习对齐技术",
+    "包含DeepSeek、LLaMA、Qwen等模型微调实践",
+    "使用Jupyter Notebook提供可运行示例"
+  ],
+  "tags": [
+    "reinforcement-learning",
+    "llm",
+    "rlhf",
+    "rlaif",
+    "alignment",
+    "fine-tuning",
+    "agents"
+  ],
+  "relevance_score": 10,
+  "score_reason": "直接聚焦LLM强化学习与对齐前沿技术",
+  "author": "sinanuozdemir",
+  "published_at": "2023-08-10T16:41:46Z",
+  "fetched_at": "2026-12-18T14:43:54.656940+00:00",
+  "status": "draft",
+  "category": "other",
+  "channels": [
+    "telegram",
+    "feishu"
+  ],
+  "slug": "sinanuozdemir-oreilly-llm-rl-alignment"
+}

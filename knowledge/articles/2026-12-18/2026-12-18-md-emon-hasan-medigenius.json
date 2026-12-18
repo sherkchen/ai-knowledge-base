@@ -1,0 +1,32 @@
+{
+  "id": "github-20261218-007",
+  "title": "Md-Emon-Hasan/MediGenius",
+  "source": "github_trending",
+  "source_url": "https://github.com/Md-Emon-Hasan/MediGenius",
+  "summary": "AI驱动的多代理医疗助手，内置确定性安全层，结合RAG与多路检索，前后验证LLM输出。",
+  "highlights": [
+    "多代理医疗AI助手，集成危机检测与拒绝话题硬停止",
+    "每次LLM调用前后进行诊断验证与剂量接地",
+    "并行RAG、Wikipedia和Tavily检索，支持症状与药物问题路由"
+  ],
+  "tags": [
+    "ai-agents",
+    "healthcare-ai",
+    "llm",
+    "rag",
+    "multi-agent",
+    "medical-safety"
+  ],
+  "relevance_score": 9,
+  "score_reason": "多代理LLM医疗系统，结合RAG与安全验证，高度相关",
+  "author": "Md-Emon-Hasan",
+  "published_at": "2025-04-30T17:17:17Z",
+  "fetched_at": "2026-12-18T14:43:54.656956+00:00",
+  "status": "draft",
+  "category": "tool",
+  "channels": [
+    "telegram",
+    "feishu"
+  ],
+  "slug": "md-emon-hasan-medigenius"
+}

@@ -1,0 +1,34 @@
+{
+  "id": "rss-20261218-033",
+  "title": "Governing an AI-Built Evaluation: A Controlled Study of the audit-xls Agent Skill",
+  "source": "rss_feed",
+  "source_url": "https://arxiv.org/abs/2612.27668",
+  "summary": "研究通过13阶段方法治理AI构建评估，对照测试Anthropic审计技能audit-xls；36次运行显示该技能无优势、成本更高。",
+  "highlights": [
+    "提出13阶段协议，以人工授权和证据控制AI构建评估流程",
+    "对照实验中audit-xls技能结构化诊断低于无技能配置（15/18对18/18），成本和时间更高",
+    "多层评审与测试发现早期遗漏缺陷，包括客户端选项静默移除技能"
+  ],
+  "tags": [
+    "ai agents",
+    "evaluation",
+    "llm",
+    "claude",
+    "audit-xls",
+    "controlled study",
+    "verification",
+    "agent skills"
+  ],
+  "relevance_score": 9,
+  "score_reason": "涉及AI编码代理、LLM评估与Agent技能对照实验，高度相关",
+  "author": "Gregory M. Ruddell (SnailSafe AI)",
+  "published_at": "Fri, 18 Dec 2026 00:00:00 -0500",
+  "fetched_at": "2026-12-18T14:43:54.657186+00:00",
+  "status": "draft",
+  "category": "paper",
+  "channels": [
+    "telegram",
+    "feishu"
+  ],
+  "slug": "governing-an-ai-built-evaluation-a-controlled-study-of-the-audit-xls-agent-skill"
+}

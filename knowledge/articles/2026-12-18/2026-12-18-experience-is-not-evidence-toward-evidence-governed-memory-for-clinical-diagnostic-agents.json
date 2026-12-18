@@ -1,0 +1,32 @@
+{
+  "id": "rss-20261218-025",
+  "title": "Experience Is Not Evidence: Toward Evidence-Governed Memory for Clinical Diagnostic Agents",
+  "source": "rss_feed",
+  "source_url": "https://arxiv.org/abs/2612.27408",
+  "summary": "提出EviMem框架，让临床诊断智能体以证据治理记忆：分离病例经验形成与跨患者复用验证，准确率61.87%，优于原始经验5.8个百分点。",
+  "highlights": [
+    "提出EviMem框架，实现临床诊断智能体的证据治理记忆",
+    "通过跨患者结果对比筛选经验，合格经验进入Active记忆库",
+    "在MedDialogRubrics准确率达61.87%，比原始经验高5.80个百分点"
+  ],
+  "tags": [
+    "evidence-governed memory",
+    "clinical diagnostic agents",
+    "llm agents",
+    "self-evolving agents",
+    "medical ai",
+    "memory management"
+  ],
+  "relevance_score": 9,
+  "score_reason": "直接研究LLM医学智能体记忆治理与经验复用，高度相关",
+  "author": "Zijian Xu, Hongyu Chen, Tahmid Hussain, Qi Xu, Md Mahmudul Hasan, Mei Liu",
+  "published_at": "Fri, 18 Dec 2026 00:00:00 -0500",
+  "fetched_at": "2026-12-18T14:43:54.657116+00:00",
+  "status": "draft",
+  "category": "paper",
+  "channels": [
+    "telegram",
+    "feishu"
+  ],
+  "slug": "experience-is-not-evidence-toward-evidence-governed-memory-for-clinical-diagnostic-agents"
+}

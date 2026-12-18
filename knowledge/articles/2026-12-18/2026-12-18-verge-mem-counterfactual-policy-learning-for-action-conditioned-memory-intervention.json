@@ -1,0 +1,33 @@
+{
+  "id": "rss-20261218-038",
+  "title": "VERGE-Mem: Counterfactual Policy Learning for Action-Conditioned Memory Intervention",
+  "source": "rss_feed",
+  "source_url": "https://arxiv.org/abs/2612.27839",
+  "summary": "VERGE-Mem框架将记忆复用建模为动作条件干预，学习何时及如何利用失败记忆，无需微调，在多项任务中提升性能并减少推理token。",
+  "highlights": [
+    "提出VERGE-Mem，将记忆复用转化为动作条件干预",
+    "通过共享控制器决定是否探查及是否修改提案，优化终端效用",
+    "在ALFWorld、WebShop等任务平均提升4.6个百分点，推理token减少37%"
+  ],
+  "tags": [
+    "llm agents",
+    "memory intervention",
+    "policy learning",
+    "counterfactual reasoning",
+    "efficient inference",
+    "agent memory",
+    "reinforcement learning"
+  ],
+  "relevance_score": 10,
+  "score_reason": "直接针对LLM Agent记忆与决策优化",
+  "author": "Wenzhe Huang, Jiabao Dou, Canran Xiao",
+  "published_at": "Fri, 18 Dec 2026 00:00:00 -0500",
+  "fetched_at": "2026-12-18T14:43:54.657230+00:00",
+  "status": "draft",
+  "category": "paper",
+  "channels": [
+    "telegram",
+    "feishu"
+  ],
+  "slug": "verge-mem-counterfactual-policy-learning-for-action-conditioned-memory-intervention"
+}

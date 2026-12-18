@@ -1,0 +1,33 @@
+{
+  "id": "rss-20261218-031",
+  "title": "Uncovering the Agentic Cost of Low-Rank Compression",
+  "source": "rss_feed",
+  "source_url": "https://arxiv.org/abs/2612.27611",
+  "summary": "研究低秩压缩对LLM智能体能力的影响，提出LACE评估与AttnAlign注意力对齐恢复方法。",
+  "highlights": [
+    "提出LACE基准，系统评估低秩分解对五种智能体能力的影响。",
+    "压缩智能体在长上下文理解与交互式实际应用中显著退化，并重复无效动作。",
+    "提出AttnAlign对齐注意力权重分布，提升压缩智能体性能且无额外推理开销。"
+  ],
+  "tags": [
+    "low-rank compression",
+    "llm agents",
+    "benchmark",
+    "attention alignment",
+    "model compression",
+    "agent capabilities",
+    "arxiv"
+  ],
+  "relevance_score": 10,
+  "score_reason": "直接研究LLM智能体压缩影响及恢复方法，高度相关。",
+  "author": "Daniel Agyei Asante, Yang Li",
+  "published_at": "Fri, 18 Dec 2026 00:00:00 -0500",
+  "fetched_at": "2026-12-18T14:43:54.657169+00:00",
+  "status": "draft",
+  "category": "paper",
+  "channels": [
+    "telegram",
+    "feishu"
+  ],
+  "slug": "uncovering-the-agentic-cost-of-low-rank-compression"
+}

@@ -1,0 +1,34 @@
+{
+  "id": "rss-20261218-036",
+  "title": "Causal Health Agent: From Wearable Sensor Anomalies to Evidence-Grounded Explanations",
+  "source": "rss_feed",
+  "source_url": "https://arxiv.org/abs/2612.27764",
+  "summary": "提出因果健康智能体，将智能手表异常与时滞因果结构关联，排序上游解释、验证医学证据并生成健康叙述。",
+  "highlights": [
+    "连接智能手表异常与时滞因果结构",
+    "对候选上游解释排序并用医学证据验证",
+    "通过自动评估和医生评估生成健康叙述"
+  ],
+  "tags": [
+    "causal-health-agent",
+    "wearable-sensors",
+    "health-monitoring",
+    "causal-inference",
+    "evidence-grounded",
+    "llm-agent",
+    "smartwatch",
+    "arxiv"
+  ],
+  "relevance_score": 8,
+  "score_reason": "以智能体框架整合因果推理与医学证据生成，属LLM/AI健康应用。",
+  "author": "Farnaz Sadat Mirnezami, Heidar Davoudi, Ali Neshati",
+  "published_at": "Fri, 18 Dec 2026 00:00:00 -0500",
+  "fetched_at": "2026-12-18T14:43:54.657212+00:00",
+  "status": "draft",
+  "category": "paper",
+  "channels": [
+    "telegram",
+    "feishu"
+  ],
+  "slug": "causal-health-agent-from-wearable-sensor-anomalies-to-evidence-grounded-explanations"
+}

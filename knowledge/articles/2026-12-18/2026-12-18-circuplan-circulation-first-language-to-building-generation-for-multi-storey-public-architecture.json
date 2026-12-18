@@ -1,0 +1,34 @@
+{
+  "id": "rss-20261218-037",
+  "title": "CircuPlan: Circulation-First Language-to-Building Generation for Multi-Storey Public Architecture",
+  "source": "rss_feed",
+  "source_url": "https://arxiv.org/abs/2612.27786",
+  "summary": "CircuPlan：语言驱动的多层公共建筑平面生成方法，优先规划房间通达与垂直交通，确保可访问性和楼梯尺寸。",
+  "highlights": [
+    "提出CircuPlan，同时规划房间出入口和垂直交通，生成多层公共建筑平面",
+    "在100个任务中完成78栋建筑、306层，2865个房间无穿行其他房间问题",
+    "全部84个楼梯核心满足层高最小尺寸要求，优于机器人导航管线"
+  ],
+  "tags": [
+    "arxiv",
+    "llm",
+    "architecture",
+    "floor-plan",
+    "generation",
+    "spatial-reasoning",
+    "language-to-building",
+    "multi-storey"
+  ],
+  "relevance_score": 9,
+  "score_reason": "涉及LLM驱动建筑生成与空间可达性验证，高度相关",
+  "author": "Xuyou Yang, Immanuel Koh",
+  "published_at": "Fri, 18 Dec 2026 00:00:00 -0500",
+  "fetched_at": "2026-12-18T14:43:54.657221+00:00",
+  "status": "draft",
+  "category": "paper",
+  "channels": [
+    "telegram",
+    "feishu"
+  ],
+  "slug": "circuplan-circulation-first-language-to-building-generation-for-multi-storey-public-architecture"
+}

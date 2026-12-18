@@ -1,0 +1,33 @@
+{
+  "id": "rss-20261218-027",
+  "title": "The Cost of Freezing the Logging Policy in Finite-Alphabet Policy Evaluation",
+  "source": "rss_feed",
+  "source_url": "https://arxiv.org/abs/2612.27533",
+  "summary": "研究有限MDP策略评估中冻结日志策略的标签符号成本，给出无偏估计所需符号的上下界及采样改进。",
+  "highlights": [
+    "有限MDP已知动力学下，无偏策略价值差估计所需标签符号有最坏情况上下界。",
+    "小幅采样改动可消除随最大绝对得分双对数增长的额外成本。",
+    "两步家族中占位质量重分配至多1/512可实现全局最小五符号；数值实验显示标签存储节省40%。"
+  ],
+  "tags": [
+    "reinforcement learning",
+    "policy evaluation",
+    "logging policy",
+    "variance reduction",
+    "markov decision process",
+    "counterfactual evaluation",
+    "finite alphabet"
+  ],
+  "relevance_score": 8,
+  "score_reason": "强化学习策略评估与方差优化，属AI/Agent核心主题",
+  "author": "Kourosh Shahnazari",
+  "published_at": "Fri, 18 Dec 2026 00:00:00 -0500",
+  "fetched_at": "2026-12-18T14:43:54.657135+00:00",
+  "status": "draft",
+  "category": "paper",
+  "channels": [
+    "telegram",
+    "feishu"
+  ],
+  "slug": "the-cost-of-freezing-the-logging-policy-in-finite-alphabet-policy-evaluation"
+}

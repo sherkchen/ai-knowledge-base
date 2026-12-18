@@ -1,0 +1,34 @@
+{
+  "id": "rss-20261218-035",
+  "title": "Inference Scaling",
+  "source": "rss_feed",
+  "source_url": "https://arxiv.org/abs/2612.27736",
+  "summary": "提出训练免推理扩展算法，通过分阶段并行探索与剪枝，提升LLM复杂任务性能，无需权重更新。",
+  "highlights": [
+    "训练免算法将多样本反馈直接用于当前问题，近似RL目标",
+    "分阶段并行探索前缀、剪枝弱分支，保留完整响应防止漂移",
+    "在7个数学、编程和科学基准上超越Best-of-N、Beam Search等基线，最高提升18.3个百分点"
+  ],
+  "tags": [
+    "inference scaling",
+    "test-time compute",
+    "reinforcement learning",
+    "llm",
+    "reasoning",
+    "search",
+    "sampling",
+    "reward models"
+  ],
+  "relevance_score": 10,
+  "score_reason": "核心探讨LLM推理扩展与搜索采样，高度相关",
+  "author": "Xiangyu Chang, Min Zhao, Zichun Ye, Zili Wang, Jianhai Luan, Yanzhi Yi, Jinye Du, Zuohe Zheng, Renwei Zhang, Xinwei Hu",
+  "published_at": "Fri, 18 Dec 2026 00:00:00 -0500",
+  "fetched_at": "2026-12-18T14:43:54.657204+00:00",
+  "status": "draft",
+  "category": "paper",
+  "channels": [
+    "telegram",
+    "feishu"
+  ],
+  "slug": "inference-scaling"
+}

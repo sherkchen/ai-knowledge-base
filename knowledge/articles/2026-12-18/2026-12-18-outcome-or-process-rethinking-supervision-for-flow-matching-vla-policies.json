@@ -1,0 +1,33 @@
+{
+  "id": "rss-20261218-039",
+  "title": "Outcome or Process? Rethinking Supervision for Flow-Matching VLA Policies",
+  "source": "rss_feed",
+  "source_url": "https://arxiv.org/abs/2612.27871",
+  "summary": "论文重新思考流匹配VLA策略的监督方式，提出路径速度蒸馏PVD，回归教师速度场优于动作块标签。",
+  "highlights": [
+    "提出PVD，在学生求解轨迹的分离状态上回归冻结教师的速度场。",
+    "在ManiSkill、Meta-World、CALVIN上显著优于DAgger动作块标签。",
+    "增益主要来自直接教师速度目标，但在两步部署时失效。"
+  ],
+  "tags": [
+    "flow-matching",
+    "vision-language-action",
+    "distillation",
+    "robotics",
+    "policy-learning",
+    "imitation-learning",
+    "arxiv"
+  ],
+  "relevance_score": 9,
+  "score_reason": "流匹配VLA策略蒸馏，涉及机器人智能体学习，相关度高",
+  "author": "Zesen Wang, Ruixiao Zhu, Wei Chen, Ruihao Xiao, Xinhai Sun",
+  "published_at": "Fri, 18 Dec 2026 00:00:00 -0500",
+  "fetched_at": "2026-12-18T14:43:54.657238+00:00",
+  "status": "draft",
+  "category": "paper",
+  "channels": [
+    "telegram",
+    "feishu"
+  ],
+  "slug": "outcome-or-process-rethinking-supervision-for-flow-matching-vla-policies"
+}

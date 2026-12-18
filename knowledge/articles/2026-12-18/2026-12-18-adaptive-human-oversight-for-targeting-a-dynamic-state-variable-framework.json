@@ -1,0 +1,34 @@
+{
+  "id": "rss-20261218-026",
+  "title": "Adaptive Human Oversight for Targeting: A Dynamic State Variable Framework",
+  "source": "rss_feed",
+  "source_url": "https://arxiv.org/abs/2612.27429",
+  "summary": "论文提出自适应人类监督框架，在AI目标打击中动态分配注意力，平衡价值与未授权行动。",
+  "highlights": [
+    "自适应监督超过HITL回报3.90且无未授权静默交战",
+    "HOTL/HOOTL虽获更多原始价值但未授权行动多",
+    "学习注意力模型提高回报并减少查看次数"
+  ],
+  "tags": [
+    "human-in-the-loop",
+    "human-on-the-loop",
+    "autonomous targeting",
+    "adaptive oversight",
+    "reinforcement learning",
+    "military ai",
+    "ai safety",
+    "dynamic state variable"
+  ],
+  "relevance_score": 8,
+  "score_reason": "直接研究AI自主决策与人类监督策略，高度相关",
+  "author": "Matthew L. Corbett",
+  "published_at": "Fri, 18 Dec 2026 00:00:00 -0500",
+  "fetched_at": "2026-12-18T14:43:54.657126+00:00",
+  "status": "draft",
+  "category": "paper",
+  "channels": [
+    "telegram",
+    "feishu"
+  ],
+  "slug": "adaptive-human-oversight-for-targeting-a-dynamic-state-variable-framework"
+}

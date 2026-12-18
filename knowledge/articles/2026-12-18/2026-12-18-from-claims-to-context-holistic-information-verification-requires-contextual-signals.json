@@ -1,0 +1,33 @@
+{
+  "id": "rss-20261218-030",
+  "title": "From Claims to Context: Holistic Information Verification Requires Contextual Signals",
+  "source": "rss_feed",
+  "source_url": "https://arxiv.org/abs/2612.27575",
+  "summary": "生成式AI削弱内容本身判别信号，自动事实核查需结合声明与上下文信号（时间、来源、网络位置）以提升验证效果。",
+  "highlights": [
+    "生成式AI降低内容一致性作为真实性的判别价值",
+    "上下文信号包括时间定位、来源归属与网络位置",
+    "需处理证据冲突、可验证性与主观性差异"
+  ],
+  "tags": [
+    "fact-checking",
+    "generative-ai",
+    "contextual-signals",
+    "information-verification",
+    "machine-learning",
+    "temporal-grounding",
+    "arxiv"
+  ],
+  "relevance_score": 8,
+  "score_reason": "涉及生成式AI与事实核查，与LLM应用相关但非Agent核心",
+  "author": "Emma Kondrup, Islam Eldifrawi, Tong Wu, Zachary Yang, Sebastian Sabry, Michael Bronstein, Jean-Francois Godbout, Reihaneh Rabbany, Shenyang Huang",
+  "published_at": "Fri, 18 Dec 2026 00:00:00 -0500",
+  "fetched_at": "2026-12-18T14:43:54.657160+00:00",
+  "status": "draft",
+  "category": "paper",
+  "channels": [
+    "telegram",
+    "feishu"
+  ],
+  "slug": "from-claims-to-context-holistic-information-verification-requires-contextual-signals"
+}

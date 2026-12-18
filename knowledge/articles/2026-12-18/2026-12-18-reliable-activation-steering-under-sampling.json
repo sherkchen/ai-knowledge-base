@@ -1,0 +1,34 @@
+{
+  "id": "rss-20261218-022",
+  "title": "Reliable Activation Steering under Sampling",
+  "source": "rss_feed",
+  "source_url": "https://arxiv.org/abs/2612.27282",
+  "summary": "激活引导在重复采样下不可靠，本文用强化学习联合优化引导方向与逐token强度MLP，提升多采样成功率。",
+  "highlights": [
+    "现有六种激活引导方法在重复采样下不可靠，增加强度仍无法消除失败并降低自由回答质量",
+    "提出用强化学习联合优化引导方向和逐token强度调节MLP，保持良性输入行为",
+    "八次独立采样全部成功概率：拒绝移除从30.1%升至85.6%，MASK诚实从64.8%升至81.0%"
+  ],
+  "tags": [
+    "activation steering",
+    "llm",
+    "reinforcement learning",
+    "reliability",
+    "sampling",
+    "refusal removal",
+    "honesty",
+    "tail risks"
+  ],
+  "relevance_score": 10,
+  "score_reason": "聚焦LLM激活引导可靠性，提出RL方法，直接相关",
+  "author": "Kristiyan Sakalyan, Niklas Herbster, Tommaso Tosato, Gauthier Gidel, Leo Schwinn",
+  "published_at": "Fri, 18 Dec 2026 00:00:00 -0500",
+  "fetched_at": "2026-12-18T14:43:54.657090+00:00",
+  "status": "draft",
+  "category": "paper",
+  "channels": [
+    "telegram",
+    "feishu"
+  ],
+  "slug": "reliable-activation-steering-under-sampling"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "rss-20261218-021",
+  "title": "A probability-anchored method for second-stage adjudication of suspected duplicate reports in pharmacovigilance: algorithm development and validation",
+  "source": "rss_feed",
+  "source_url": "https://arxiv.org/abs/2612.27260",
+  "summary": "药物警戒重复报告二次判定使用概率锚定方法，结合可选大语言模型提取信息，提升精确度。",
+  "highlights": [
+    "vigiTwin采用概率锚定、上下文敏感的二次判定，将精度从78%提升至90%。",
+    "结合可选大语言模型提取人口统计学和来源上下文信息，分类具有确定性。",
+    "在FDA Gold/Silver和MHRA参考集上评估，召回率基本持平或略降。"
+  ],
+  "tags": [
+    "pharmacovigilance",
+    "duplicate-detection",
+    "adverse-events",
+    "large-language-model",
+    "algorithm",
+    "validation",
+    "healthcare"
+  ],
+  "relevance_score": 6,
+  "score_reason": "涉及LLM辅助信息提取，但核心为药物警戒判定算法。",
+  "author": "G. Niklas Nor\\'en, Jos\\'e Antonio Maza Larrea, Jim W. Barrett",
+  "published_at": "Fri, 18 Dec 2026 00:00:00 -0500",
+  "fetched_at": "2026-12-18T14:43:54.657075+00:00",
+  "status": "draft",
+  "category": "paper",
+  "channels": [
+    "telegram",
+    "feishu"
+  ],
+  "slug": "a-probability-anchored-method-for-second-stage-adjudication-of-suspected-duplicate-reports-in-pharmacovigilance-algorithm-development-and-validation"
+}

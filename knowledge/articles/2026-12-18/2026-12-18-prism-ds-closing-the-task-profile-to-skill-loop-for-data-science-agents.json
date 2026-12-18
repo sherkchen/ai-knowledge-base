@@ -1,0 +1,33 @@
+{
+  "id": "rss-20261218-034",
+  "title": "PRISM-DS: Closing the Task-Profile-to-Skill Loop for Data-Science Agents",
+  "source": "rss_feed",
+  "source_url": "https://arxiv.org/abs/2612.27692",
+  "summary": "PRISM-DS框架通过任务画像与技能检索闭环，用LLM从精选技能库检索知识，提升数据科学智能体表现。",
+  "highlights": [
+    "提出PRISM-DS，闭环连接任务画像与技能检索",
+    "构建含4421个技能的精选知识库，源自1504个获奖笔记本",
+    "在DSBench等基准上超越最强基线，性能提升明显"
+  ],
+  "tags": [
+    "llm",
+    "data-science-agent",
+    "skill-retrieval",
+    "task-profiling",
+    "framework",
+    "benchmark",
+    "arxiv"
+  ],
+  "relevance_score": 9,
+  "score_reason": "涉及LLM数据科学代理与技能检索框架",
+  "author": "Fan Shu, Yite Wang, Ruofan Wu, Boyi Liu, Zhewei Yao, Yuxiong He, Feng Yan",
+  "published_at": "Fri, 18 Dec 2026 00:00:00 -0500",
+  "fetched_at": "2026-12-18T14:43:54.657196+00:00",
+  "status": "draft",
+  "category": "framework",
+  "channels": [
+    "telegram",
+    "feishu"
+  ],
+  "slug": "prism-ds-closing-the-task-profile-to-skill-loop-for-data-science-agents"
+}
