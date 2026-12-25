@@ -1,0 +1,33 @@
+{
+  "id": "github-20261225-007",
+  "title": "mchittineni/ultimate-ai-engineering-guide",
+  "source": "github_trending",
+  "source_url": "https://github.com/mchittineni/ultimate-ai-engineering-guide",
+  "summary": "GitHub上的AI工程面试指南，涵盖200+道AI、GenAI、LLM、智能体、LLMOps等面试题及详解示例。",
+  "highlights": [
+    "涵盖200+ AI、Gen AI、LLM、Agentic AI等面试题",
+    "每题含简短答案、深入解析、示例与面试技巧",
+    "面向FDE、AI系统架构师、LLMOps等10大主题"
+  ],
+  "tags": [
+    "ai-engineering",
+    "llm",
+    "generative-ai",
+    "agentic-ai",
+    "llmops",
+    "interview-questions",
+    "ai-platform"
+  ],
+  "relevance_score": 10,
+  "score_reason": "内容直接聚焦AI、LLM、Agentic AI与LLMOps面试指南，高度相关。",
+  "author": "mchittineni",
+  "published_at": "2026-08-10T14:54:05Z",
+  "fetched_at": "2026-12-25T15:32:19.992297+00:00",
+  "status": "draft",
+  "category": "other",
+  "channels": [
+    "telegram",
+    "feishu"
+  ],
+  "slug": "mchittineni-ultimate-ai-engineering-guide"
+}

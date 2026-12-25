@@ -1,0 +1,33 @@
+{
+  "id": "rss-20261225-024",
+  "title": "From Olympiads to Word Problems: Exposing Reasoning Gaps in Large Language Models",
+  "source": "rss_feed",
+  "source_url": "https://arxiv.org/abs/2612.37882",
+  "summary": "大型语言模型在形式基准表现出色，但在自然语境多约束逻辑推理上差距显著，最佳模型仍失败近40%。",
+  "highlights": [
+    "ReasonBench将逻辑谜题嵌入真实场景，测试约束满足、指代消歧、时序推理等能力",
+    "数学和编码推理的进步未迁移到上下文推理挑战，最佳模型失败近40%",
+    "识别八种系统失败模式，包括忽略硬约束、虚假确定性等"
+  ],
+  "tags": [
+    "reasoning",
+    "benchmark",
+    "llm",
+    "contextual-reasoning",
+    "constraint-satisfaction",
+    "evaluation",
+    "language-models"
+  ],
+  "relevance_score": 9,
+  "score_reason": "论文直接评估LLM推理能力并提出新基准，相关度很高。",
+  "author": "Mohammadreza Armandpour, Songfang Han, Iman Mirzadeh, Fartash Faghri, Keivan Alizadeh, Parshin Shojaee, Mohammad Hossein Sekhavat, David Harrison, Duc N. M Hoang, Minsik Cho, Mehrdad Farajtabar",
+  "published_at": "Fri, 25 Dec 2026 00:00:00 -0500",
+  "fetched_at": "2026-12-25T15:32:19.992585+00:00",
+  "status": "draft",
+  "category": "paper",
+  "channels": [
+    "telegram",
+    "feishu"
+  ],
+  "slug": "from-olympiads-to-word-problems-exposing-reasoning-gaps-in-large-language-models"
+}

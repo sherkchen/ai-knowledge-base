@@ -1,0 +1,33 @@
+{
+  "id": "github-20261225-014",
+  "title": "JacKaL37/TheHardProblem",
+  "source": "github_trending",
+  "source_url": "https://github.com/JacKaL37/TheHardProblem",
+  "summary": "关于意识定义的阅读小组材料，关注LLM、AI模型与智能体认知能力的边界。",
+  "highlights": [
+    "围绕意识定义边界的阅读与讨论材料",
+    "关注LLM和智能体系统对认知能力的模拟",
+    "以研究为导向，可能衍生播客内容"
+  ],
+  "tags": [
+    "consciousness",
+    "llm",
+    "ai",
+    "agentic-systems",
+    "philosophy",
+    "cognitive-science",
+    "reading-group"
+  ],
+  "relevance_score": 7,
+  "score_reason": "直接探讨LLM与智能体意识相关议题，但非技术实现。",
+  "author": "JacKaL37",
+  "published_at": "2024-08-20T20:19:59Z",
+  "fetched_at": "2026-12-25T15:32:19.992375+00:00",
+  "status": "draft",
+  "category": "research",
+  "channels": [
+    "telegram",
+    "feishu"
+  ],
+  "slug": "jackal37-thehardproblem"
+}

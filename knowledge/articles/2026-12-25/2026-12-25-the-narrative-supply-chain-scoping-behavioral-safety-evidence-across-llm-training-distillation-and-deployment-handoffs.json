@@ -1,0 +1,34 @@
+{
+  "id": "rss-20261225-021",
+  "title": "The Narrative Supply Chain: Scoping Behavioral Safety Evidence Across LLM Training, Distillation, and Deployment Handoffs",
+  "source": "rss_feed",
+  "source_url": "https://arxiv.org/abs/2612.37840",
+  "summary": "提出叙事供应链，界定LLM训练、蒸馏与部署交接中行为安全证据的适用性与转移理由。",
+  "highlights": [
+    "定义NSC为以声明为中心的依赖图，跟踪模型行为塑造谱系",
+    "提出NSC保证清单，将行为证据绑定版本化构建与运行域",
+    "实现JSON Schema验证器，并用重构交接及合成撤销场景分析评估"
+  ],
+  "tags": [
+    "llm safety",
+    "safety evidence",
+    "provenance",
+    "distillation",
+    "fine-tuning",
+    "deployment",
+    "assurance",
+    "json schema"
+  ],
+  "relevance_score": 9,
+  "score_reason": "直接涉及LLM安全证据与交接，主题高度相关",
+  "author": "Kemal Akman, Vanessa Schwarz",
+  "published_at": "Fri, 25 Dec 2026 00:00:00 -0500",
+  "fetched_at": "2026-12-25T15:32:19.992553+00:00",
+  "status": "draft",
+  "category": "paper",
+  "channels": [
+    "telegram",
+    "feishu"
+  ],
+  "slug": "the-narrative-supply-chain-scoping-behavioral-safety-evidence-across-llm-training-distillation-and-deployment-handoffs"
+}

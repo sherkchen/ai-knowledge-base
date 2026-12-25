@@ -1,0 +1,33 @@
+{
+  "id": "rss-20261225-025",
+  "title": "Reveal Policies in Diffusion Language Models",
+  "source": "rss_feed",
+  "source_url": "https://arxiv.org/abs/2612.37904",
+  "summary": "研究扩散语言模型中的揭示策略，证明其影响生成分布，通过规划与策略混合提升推理性能。",
+  "highlights": [
+    "揭示策略是解码器规范的一部分，不同因果策略可诱导不同答案分布。",
+    "给出Bellman和占用测度规划及有限集成投票公式，用于预算约束下的效用优化。",
+    "在LLaDA/Dream等模型上，混合揭示策略比自洽提升2.0点，投票公式排序相关0.94-0.96。"
+  ],
+  "tags": [
+    "diffusion language models",
+    "reveal policy",
+    "masked diffusion",
+    "decoding",
+    "self-consistency",
+    "inference-time compute",
+    "llm"
+  ],
+  "relevance_score": 10,
+  "score_reason": "直接研究LLM解码与推理优化，属于AI核心主题",
+  "author": "Xingzi Xu, Karim Bouyarmane",
+  "published_at": "Fri, 25 Dec 2026 00:00:00 -0500",
+  "fetched_at": "2026-12-25T15:32:19.992595+00:00",
+  "status": "draft",
+  "category": "paper",
+  "channels": [
+    "telegram",
+    "feishu"
+  ],
+  "slug": "reveal-policies-in-diffusion-language-models"
+}

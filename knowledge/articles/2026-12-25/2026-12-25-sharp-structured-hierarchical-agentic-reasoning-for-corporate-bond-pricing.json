@@ -1,0 +1,34 @@
+{
+  "id": "rss-20261225-026",
+  "title": "SHARP: Structured Hierarchical Agentic Reasoning for Corporate Bond Pricing",
+  "source": "rss_feed",
+  "source_url": "https://arxiv.org/abs/2612.37911",
+  "summary": "提出SHARP多智能体LLM管道，通过层级定价代理与结构化思维链预测公司债券价格，超越基线模型。",
+  "highlights": [
+    "SHARP采用多智能体层级路由，根据债券流动性与市场波动自适应选择定价代理",
+    "每个代理使用结构化思维链，先输出数值中间量再最终预测，并进行在线校准",
+    "在TRACE数据上超越LightGBM、Chronos-2及单代理CoT-LLM，低流动性债券提升最大"
+  ],
+  "tags": [
+    "multi-agent systems",
+    "llm",
+    "structured cot",
+    "bond pricing",
+    "financial ai",
+    "hierarchical agents",
+    "calibration",
+    "arxiv"
+  ],
+  "relevance_score": 10,
+  "score_reason": "多智能体LLM与结构化推理在金融定价应用，高度相关",
+  "author": "Ni Ma, Chen-Tse Tsai, Yeu-Chern Harn, Chirag Gupta, Prabhanjan Kambadur, Ioana Baldini, David Rosenberg, Camilo Ortiz",
+  "published_at": "Fri, 25 Dec 2026 00:00:00 -0500",
+  "fetched_at": "2026-12-25T15:32:19.992604+00:00",
+  "status": "draft",
+  "category": "paper",
+  "channels": [
+    "telegram",
+    "feishu"
+  ],
+  "slug": "sharp-structured-hierarchical-agentic-reasoning-for-corporate-bond-pricing"
+}

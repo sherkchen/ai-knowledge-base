@@ -1,0 +1,33 @@
+{
+  "id": "rss-20261225-034",
+  "title": "Are Multiple AI Agents Smarter than One? Benchmarking Multi-Agent Systems in Theoretical Physics and Mathematics",
+  "source": "rss_feed",
+  "source_url": "https://arxiv.org/abs/2612.38051",
+  "summary": "多智能体系统在理论物理和数学基准上未必优于单一推理模型，但有成本优势；引入开源库MAS-Babel，发现agreement cascade以33-61%成本达到最佳单模型性能。",
+  "highlights": [
+    "引入开源多智能体架构库 MAS-Babel，用于统一比较 MAS 与单模型。",
+    "在理论物理和竞赛数学基准上，MAS 多数场景可超越单模型但成本显著。",
+    "发现 agreement cascade 架构以 33-61% 成本达到最佳单模型相当性能。"
+  ],
+  "tags": [
+    "multi-agent systems",
+    "llm",
+    "benchmark",
+    "theoretical physics",
+    "mathematics",
+    "mas-babel",
+    "cost efficiency"
+  ],
+  "relevance_score": 10,
+  "score_reason": "多智能体LLM基准研究，直接相关AI Agent核心主题",
+  "author": "Andrius Tamo\\v{s}i\\=unas",
+  "published_at": "Fri, 25 Dec 2026 00:00:00 -0500",
+  "fetched_at": "2026-12-25T15:32:19.992771+00:00",
+  "status": "draft",
+  "category": "paper",
+  "channels": [
+    "telegram",
+    "feishu"
+  ],
+  "slug": "are-multiple-ai-agents-smarter-than-one-benchmarking-multi-agent-systems-in-theoretical-physics-and-mathematics"
+}

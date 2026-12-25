@@ -1,0 +1,34 @@
+{
+  "id": "github-20261225-017",
+  "title": "ashishpatel26/agentic-ai-visual-guide",
+  "source": "github_trending",
+  "source_url": "https://github.com/ashishpatel26/agentic-ai-visual-guide",
+  "summary": "AI一页图解：覆盖LLM、RAG、智能体等128个AI主题的免费PDF视觉指南。",
+  "highlights": [
+    "一页一图讲解128个AI主题",
+    "涵盖LLM基础、RAG、AI智能体、模型训练与GPU",
+    "提供免费PDF，包含面试题与MCP等内容"
+  ],
+  "tags": [
+    "llm",
+    "rag",
+    "ai-agents",
+    "agentic-ai",
+    "fine-tuning",
+    "gpu",
+    "prompt-engineering",
+    "mcp"
+  ],
+  "relevance_score": 9,
+  "score_reason": "直接覆盖LLM、RAG、智能体等核心AI主题",
+  "author": "ashishpatel26",
+  "published_at": "2026-12-24T11:23:12Z",
+  "fetched_at": "2026-12-25T15:32:19.992399+00:00",
+  "status": "draft",
+  "category": "other",
+  "channels": [
+    "telegram",
+    "feishu"
+  ],
+  "slug": "ashishpatel26-agentic-ai-visual-guide"
+}

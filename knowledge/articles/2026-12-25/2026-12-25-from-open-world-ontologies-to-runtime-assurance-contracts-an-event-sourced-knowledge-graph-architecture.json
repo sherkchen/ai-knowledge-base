@@ -1,0 +1,34 @@
+{
+  "id": "rss-20261225-027",
+  "title": "From Open-World Ontologies to Runtime Assurance Contracts: An Event-Sourced Knowledge Graph Architecture",
+  "source": "rss_feed",
+  "source_url": "https://arxiv.org/abs/2612.37956",
+  "summary": "提出TRACE-aec-kg事件溯源知识图谱架构，结合开放世界本体与三值运行时保证契约，用于BIM数字孪生合规决策。",
+  "highlights": [
+    "针对OWL开放世界假设等四类不匹配，提出事件溯源知识图谱架构TRACE-aec-kg",
+    "三值运行时保证契约将请求判定为PASS/VIOLATION/UNDETERMINED，阻止静默通过",
+    "在20个探针上RAC未授权任何不安全案例，匹配19/20目标判定，优于SHACL基线"
+  ],
+  "tags": [
+    "knowledge graph",
+    "ontology",
+    "bim",
+    "digital twin",
+    "shacl",
+    "owl",
+    "runtime assurance",
+    "event sourcing"
+  ],
+  "relevance_score": 6,
+  "score_reason": "知识图谱与规则推理相关，但缺乏LLM/Agent核心内容",
+  "author": "Serhii Zabolotnii",
+  "published_at": "Fri, 25 Dec 2026 00:00:00 -0500",
+  "fetched_at": "2026-12-25T15:32:19.992630+00:00",
+  "status": "draft",
+  "category": "paper",
+  "channels": [
+    "telegram",
+    "feishu"
+  ],
+  "slug": "from-open-world-ontologies-to-runtime-assurance-contracts-an-event-sourced-knowledge-graph-architecture"
+}

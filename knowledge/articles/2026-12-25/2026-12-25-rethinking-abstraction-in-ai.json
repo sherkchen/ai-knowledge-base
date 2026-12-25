@@ -1,0 +1,33 @@
+{
+  "id": "rss-20261225-023",
+  "title": "Rethinking Abstraction in AI",
+  "source": "rss_feed",
+  "source_url": "https://arxiv.org/abs/2612.37879",
+  "summary": "论文重新思考AI中的抽象能力，指出基础模型难以泛化，需显式建模抽象的层级、目的、歧义和交互，并提出人机协作的抽象AI愿景。",
+  "highlights": [
+    "提出抽象应显式建模四个维度：层级、目的、歧义与交互",
+    "强调歧义在抽象中的积极作用，可引导进一步具体化或情境化",
+    "主张抽象是溯因过程，需通过人机协作不断提出和修正假设"
+  ],
+  "tags": [
+    "abstraction",
+    "foundation-models",
+    "generalization",
+    "human-ai-collaboration",
+    "evaluation",
+    "reasoning",
+    "ai-agents"
+  ],
+  "relevance_score": 9,
+  "score_reason": "直接讨论基础模型抽象与推理，关乎AI智能体核心能力",
+  "author": "Filip Ilievski, Zeynep G. Saribatur, Claus-Christian Carbon, Robert L. Goldstone, Pascal Hitzler",
+  "published_at": "Fri, 25 Dec 2026 00:00:00 -0500",
+  "fetched_at": "2026-12-25T15:32:19.992577+00:00",
+  "status": "draft",
+  "category": "paper",
+  "channels": [
+    "telegram",
+    "feishu"
+  ],
+  "slug": "rethinking-abstraction-in-ai"
+}

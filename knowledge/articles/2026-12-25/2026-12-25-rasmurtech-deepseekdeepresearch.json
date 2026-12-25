@@ -1,0 +1,34 @@
+{
+  "id": "github-20261225-013",
+  "title": "rasmurtech/DeepSeekDeepResearch",
+  "source": "github_trending",
+  "source_url": "https://github.com/rasmurtech/DeepSeekDeepResearch",
+  "summary": "基于本地DeepSeek-R1、Ollama与Google搜索API的Python异步研究助手，自动采集并提炼信息。",
+  "highlights": [
+    "使用Ollama运行本地DeepSeek-R1:7b模型",
+    "集成Google Custom Search API与异步网页抓取",
+    "自动收集和精炼任意研究主题的信息"
+  ],
+  "tags": [
+    "deepseek",
+    "ollama",
+    "llm",
+    "python",
+    "web-scraping",
+    "ai-assistant",
+    "research-agent",
+    "google-search"
+  ],
+  "relevance_score": 8,
+  "score_reason": "涉及本地LLM与自动化研究Agent，AI相关度高",
+  "author": "rasmurtech",
+  "published_at": "2025-02-06T19:20:55Z",
+  "fetched_at": "2026-12-25T15:32:19.992368+00:00",
+  "status": "draft",
+  "category": "tool",
+  "channels": [
+    "telegram",
+    "feishu"
+  ],
+  "slug": "rasmurtech-deepseekdeepresearch"
+}

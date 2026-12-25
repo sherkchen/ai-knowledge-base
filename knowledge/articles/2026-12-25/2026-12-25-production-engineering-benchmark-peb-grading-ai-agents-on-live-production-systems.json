@@ -1,0 +1,33 @@
+{
+  "id": "rss-20261225-020",
+  "title": "Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems",
+  "source": "rss_feed",
+  "source_url": "https://arxiv.org/abs/2612.37838",
+  "summary": "PEB基准用41个生产任务评估AI智能体，在运行系统中通过git和部署流程变更，并验证后续状态与损害。",
+  "highlights": [
+    "引入包含41个日常生产任务的PEB基准，覆盖数据工程、基础设施、ML、SRE和产品。",
+    "智能体须通过git和团队部署流程发布变更，不安全时保留变更可得分。",
+    "表现有限：Gemini 4 Neon完全解决31%任务，76%已完成运行后续评分低于0.5。"
+  ],
+  "tags": [
+    "ai agents",
+    "benchmark",
+    "production engineering",
+    "llm evaluation",
+    "reliability",
+    "devops",
+    "arxiv"
+  ],
+  "relevance_score": 10,
+  "score_reason": "直接评测AI智能体生产工程能力，涉及LLM与Agent核心主题",
+  "author": "Shrey Dubey, Moida Praneeth Jain, Kate M. Lubrano, Naman Bhalla, Aishvarya Vishvesh Singh, Manish Shukla, Mark E. Whiting",
+  "published_at": "Fri, 25 Dec 2026 00:00:00 -0500",
+  "fetched_at": "2026-12-25T15:32:19.992540+00:00",
+  "status": "draft",
+  "category": "paper",
+  "channels": [
+    "telegram",
+    "feishu"
+  ],
+  "slug": "production-engineering-benchmark-peb-grading-ai-agents-on-live-production-systems"
+}

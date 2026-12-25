@@ -1,0 +1,33 @@
+{
+  "id": "rss-20261225-036",
+  "title": "SMASH: Structured Memory from Agent Session Hypergraphs",
+  "source": "rss_feed",
+  "source_url": "https://arxiv.org/abs/2612.38062",
+  "summary": "提出SMASH，基于代理会话超图构建结构化记忆，追踪执行超边与跨会话依赖，提升LLM代理检索和写入安全。",
+  "highlights": [
+    "会话内通过执行超边回溯压缩检查点，恢复决策相关观察，Repo-Compacted-SWE定位F1提升12.56个百分点。",
+    "跨会话分离读取披露与任务范围写入授权，阻断无效程序写入，实现零不安全写入。",
+    "机制在模拟Diary-Compacted-Guard上达到91.7%一致性，并通过Lean 4形式化保证。"
+  ],
+  "tags": [
+    "llm agents",
+    "memory",
+    "session hypergraph",
+    "tool calling",
+    "benchmark",
+    "arxiv",
+    "structured memory"
+  ],
+  "relevance_score": 10,
+  "score_reason": "直接研究LLM代理记忆与工具调用安全",
+  "author": "Yi Lin, Guanye Li, Hanyuan Zhu, Kuai Fang",
+  "published_at": "Fri, 25 Dec 2026 00:00:00 -0500",
+  "fetched_at": "2026-12-25T15:32:19.992796+00:00",
+  "status": "draft",
+  "category": "paper",
+  "channels": [
+    "telegram",
+    "feishu"
+  ],
+  "slug": "smash-structured-memory-from-agent-session-hypergraphs"
+}

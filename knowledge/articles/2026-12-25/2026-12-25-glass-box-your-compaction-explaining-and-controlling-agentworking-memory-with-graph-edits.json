@@ -1,0 +1,34 @@
+{
+  "id": "rss-20261225-028",
+  "title": "Glass-Box Your Compaction: Explaining and Controlling AgentWorking Memory with Graph Edits",
+  "source": "rss_feed",
+  "source_url": "https://arxiv.org/abs/2612.37982",
+  "summary": "论文提出基于图编辑的Agent工作记忆压缩方法，可解释地控制信息保留、删除与合并，并降低执行器token消耗。",
+  "highlights": [
+    "将交互历史表示为图，显式追踪信息的保留、删除、合并与重写。",
+    "训练风险模型选择每一步删除或合并的节点，实现可解释压缩控制。",
+    "在BFCL测试上，学习图编辑策略比全历史基线减少33%-39%执行器token，且任务成功率保持或提升。"
+  ],
+  "tags": [
+    "agent memory",
+    "context compaction",
+    "graph editing",
+    "explainability",
+    "llm agents",
+    "working memory",
+    "token efficiency",
+    "arxiv paper"
+  ],
+  "relevance_score": 9,
+  "score_reason": "直接涉及LLM Agent记忆压缩与可解释性，高度相关",
+  "author": "Bofeng Cao, Ruqi Yang, Jiatong Yan, Li Lucy, Shixiao Liang, Haotian Ma",
+  "published_at": "Fri, 25 Dec 2026 00:00:00 -0500",
+  "fetched_at": "2026-12-25T15:32:19.992656+00:00",
+  "status": "draft",
+  "category": "paper",
+  "channels": [
+    "telegram",
+    "feishu"
+  ],
+  "slug": "glass-box-your-compaction-explaining-and-controlling-agentworking-memory-with-graph-edits"
+}

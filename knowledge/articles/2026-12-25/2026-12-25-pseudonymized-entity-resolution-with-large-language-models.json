@@ -1,0 +1,32 @@
+{
+  "id": "rss-20261225-033",
+  "title": "Pseudonymized entity resolution with large language models",
+  "source": "rss_feed",
+  "source_url": "https://arxiv.org/abs/2612.38044",
+  "summary": "提出Blueprint方法，用托管大模型生成规则与阻塞键，本地模型执行匹配，并通过伪名化保护隐私，实体解析F1提升2-40点。",
+  "highlights": [
+    "Blueprint分离解析设计与执行，托管模型只生成身份规则和阻塞键",
+    "本地模型完成所有匹配决策，真实记录不发送给托管模型",
+    "在六个基准数据集上F1超越三种已有LLM方法2至40点"
+  ],
+  "tags": [
+    "entity resolution",
+    "large language models",
+    "pseudonymization",
+    "privacy",
+    "record linkage",
+    "llm"
+  ],
+  "relevance_score": 9,
+  "score_reason": "涉及LLM实体解析与隐私保护方法，高度相关",
+  "author": "Zhisheng Tang, Mayank Kejriwal",
+  "published_at": "Fri, 25 Dec 2026 00:00:00 -0500",
+  "fetched_at": "2026-12-25T15:32:19.992762+00:00",
+  "status": "draft",
+  "category": "paper",
+  "channels": [
+    "telegram",
+    "feishu"
+  ],
+  "slug": "pseudonymized-entity-resolution-with-large-language-models"
+}

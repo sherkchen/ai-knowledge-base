@@ -2350,6 +2350,132 @@
       "fetched_at": "2026-12-18T14:43:54.657245+00:00"
     },
     {
+      "id": "github-20261225-001",
+      "title": "shibing624/ai-paper-analysis",
+      "category": "research",
+      "slug": "shibing624-ai-paper-analysis",
+      "relevance_score": 10,
+      "status": "draft",
+      "fetched_at": "2026-12-25T15:32:19.989944+00:00"
+    },
+    {
+      "id": "github-20261225-004",
+      "title": "sinanuozdemir/oreilly-llm-rl-alignment",
+      "category": "other",
+      "slug": "sinanuozdemir-oreilly-llm-rl-alignment",
+      "relevance_score": 10,
+      "status": "draft",
+      "fetched_at": "2026-12-25T15:32:19.992247+00:00"
+    },
+    {
+      "id": "github-20261225-007",
+      "title": "mchittineni/ultimate-ai-engineering-guide",
+      "category": "other",
+      "slug": "mchittineni-ultimate-ai-engineering-guide",
+      "relevance_score": 10,
+      "status": "draft",
+      "fetched_at": "2026-12-25T15:32:19.992297+00:00"
+    },
+    {
+      "id": "github-20261225-016",
+      "title": "techsaurabh-394/ai-engineer-roadmap",
+      "category": "other",
+      "slug": "techsaurabh-394-ai-engineer-roadmap",
+      "relevance_score": 10,
+      "status": "draft",
+      "fetched_at": "2026-12-25T15:32:19.992392+00:00"
+    },
+    {
+      "id": "rss-20261225-019",
+      "title": "(Why) Are AI Models Dishonest?",
+      "category": "paper",
+      "slug": "why-are-ai-models-dishonest",
+      "relevance_score": 10,
+      "status": "draft",
+      "fetched_at": "2026-12-25T15:32:19.992515+00:00"
+    },
+    {
+      "id": "rss-20261225-020",
+      "title": "Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems",
+      "category": "paper",
+      "slug": "production-engineering-benchmark-peb-grading-ai-agents-on-live-production-systems",
+      "relevance_score": 10,
+      "status": "draft",
+      "fetched_at": "2026-12-25T15:32:19.992540+00:00"
+    },
+    {
+      "id": "rss-20261225-025",
+      "title": "Reveal Policies in Diffusion Language Models",
+      "category": "paper",
+      "slug": "reveal-policies-in-diffusion-language-models",
+      "relevance_score": 10,
+      "status": "draft",
+      "fetched_at": "2026-12-25T15:32:19.992595+00:00"
+    },
+    {
+      "id": "rss-20261225-026",
+      "title": "SHARP: Structured Hierarchical Agentic Reasoning for Corporate Bond Pricing",
+      "category": "paper",
+      "slug": "sharp-structured-hierarchical-agentic-reasoning-for-corporate-bond-pricing",
+      "relevance_score": 10,
+      "status": "draft",
+      "fetched_at": "2026-12-25T15:32:19.992604+00:00"
+    },
+    {
+      "id": "rss-20261225-029",
+      "title": "Where Does the Error Live? A Three-Level Framework for Evaluating Multi-Agent Workflows in Production",
+      "category": "paper",
+      "slug": "where-does-the-error-live-a-three-level-framework-for-evaluating-multi-agent-workflows-in-production",
+      "relevance_score": 10,
+      "status": "draft",
+      "fetched_at": "2026-12-25T15:32:19.992665+00:00"
+    },
+    {
+      "id": "rss-20261225-030",
+      "title": "Small Language Models as Autonomous Operational Agents",
+      "category": "paper",
+      "slug": "small-language-models-as-autonomous-operational-agents",
+      "relevance_score": 10,
+      "status": "draft",
+      "fetched_at": "2026-12-25T15:32:19.992675+00:00"
+    },
+    {
+      "id": "rss-20261225-031",
+      "title": "Beyond Markup: Interactivity-Aware DOM Filtering for LLM-Based Web Agents",
+      "category": "paper",
+      "slug": "beyond-markup-interactivity-aware-dom-filtering-for-llm-based-web-agents",
+      "relevance_score": 10,
+      "status": "draft",
+      "fetched_at": "2026-12-25T15:32:19.992737+00:00"
+    },
+    {
+      "id": "rss-20261225-032",
+      "title": "Social Lens: Simulating and Benchmarking the Social Behavior of Language Models in Social Deduction Games",
+      "category": "paper",
+      "slug": "social-lens-simulating-and-benchmarking-the-social-behavior-of-language-models-in-social-deduction-games",
+      "relevance_score": 10,
+      "status": "draft",
+      "fetched_at": "2026-12-25T15:32:19.992749+00:00"
+    },
+    {
+      "id": "rss-20261225-034",
+      "title": "Are Multiple AI Agents Smarter than One? Benchmarking Multi-Agent Systems in Theoretical Physics and Mathematics",
+      "category": "paper",
+      "slug": "are-multiple-ai-agents-smarter-than-one-benchmarking-multi-agent-systems-in-theoretical-physics-and-mathematics",
+      "relevance_score": 10,
+      "status": "draft",
+      "fetched_at": "2026-12-25T15:32:19.992771+00:00"
+    },
+    {
+      "id": "rss-20261225-036",
+      "title": "SMASH: Structured Memory from Agent Session Hypergraphs",
+      "category": "paper",
+      "slug": "smash-structured-memory-from-agent-session-hypergraphs",
+      "relevance_score": 10,
+      "status": "draft",
+      "fetched_at": "2026-12-25T15:32:19.992796+00:00"
+    },
+    {
       "id": "github-20260616-001",
       "title": "nitefood/ai-bash",
       "category": "tool",
@@ -5887,6 +6013,141 @@
       "fetched_at": "2026-12-18T14:43:54.657238+00:00"
     },
     {
+      "id": "github-20261225-002",
+      "title": "nitefood/ai-bash",
+      "category": "tool",
+      "slug": "nitefood-ai-bash",
+      "relevance_score": 9,
+      "status": "draft",
+      "fetched_at": "2026-12-25T15:32:19.992078+00:00"
+    },
+    {
+      "id": "github-20261225-006",
+      "title": "Md-Emon-Hasan/MediGenius",
+      "category": "tool",
+      "slug": "md-emon-hasan-medigenius",
+      "relevance_score": 9,
+      "status": "draft",
+      "fetched_at": "2026-12-25T15:32:19.992288+00:00"
+    },
+    {
+      "id": "github-20261225-008",
+      "title": "kael-bit/engram-rs",
+      "category": "tool",
+      "slug": "kael-bit-engram-rs",
+      "relevance_score": 9,
+      "status": "draft",
+      "fetched_at": "2026-12-25T15:32:19.992312+00:00"
+    },
+    {
+      "id": "github-20261225-010",
+      "title": "ankitsharma-tech/Polyagent-Research-Intelligence",
+      "category": "tool",
+      "slug": "ankitsharma-tech-polyagent-research-intelligence",
+      "relevance_score": 9,
+      "status": "draft",
+      "fetched_at": "2026-12-25T15:32:19.992343+00:00"
+    },
+    {
+      "id": "github-20261225-011",
+      "title": "richer-richard/socratic-council",
+      "category": "tool",
+      "slug": "richer-richard-socratic-council",
+      "relevance_score": 9,
+      "status": "draft",
+      "fetched_at": "2026-12-25T15:32:19.992352+00:00"
+    },
+    {
+      "id": "github-20261225-012",
+      "title": "BjornMelin/polyagent-research-intelligence",
+      "category": "tool",
+      "slug": "bjornmelin-polyagent-research-intelligence",
+      "relevance_score": 9,
+      "status": "draft",
+      "fetched_at": "2026-12-25T15:32:19.992360+00:00"
+    },
+    {
+      "id": "github-20261225-015",
+      "title": "billy-enrizky/crewai-research-assistant",
+      "category": "tool",
+      "slug": "billy-enrizky-crewai-research-assistant",
+      "relevance_score": 9,
+      "status": "draft",
+      "fetched_at": "2026-12-25T15:32:19.992384+00:00"
+    },
+    {
+      "id": "github-20261225-017",
+      "title": "ashishpatel26/agentic-ai-visual-guide",
+      "category": "other",
+      "slug": "ashishpatel26-agentic-ai-visual-guide",
+      "relevance_score": 9,
+      "status": "draft",
+      "fetched_at": "2026-12-25T15:32:19.992399+00:00"
+    },
+    {
+      "id": "github-20261225-018",
+      "title": "c1t1zen1/markgitup-research-desk",
+      "category": "tool",
+      "slug": "c1t1zen1-markgitup-research-desk",
+      "relevance_score": 9,
+      "status": "draft",
+      "fetched_at": "2026-12-25T15:32:19.992407+00:00"
+    },
+    {
+      "id": "rss-20261225-021",
+      "title": "The Narrative Supply Chain: Scoping Behavioral Safety Evidence Across LLM Training, Distillation, and Deployment Handoffs",
+      "category": "paper",
+      "slug": "the-narrative-supply-chain-scoping-behavioral-safety-evidence-across-llm-training-distillation-and-deployment-handoffs",
+      "relevance_score": 9,
+      "status": "draft",
+      "fetched_at": "2026-12-25T15:32:19.992553+00:00"
+    },
+    {
+      "id": "rss-20261225-023",
+      "title": "Rethinking Abstraction in AI",
+      "category": "paper",
+      "slug": "rethinking-abstraction-in-ai",
+      "relevance_score": 9,
+      "status": "draft",
+      "fetched_at": "2026-12-25T15:32:19.992577+00:00"
+    },
+    {
+      "id": "rss-20261225-024",
+      "title": "From Olympiads to Word Problems: Exposing Reasoning Gaps in Large Language Models",
+      "category": "paper",
+      "slug": "from-olympiads-to-word-problems-exposing-reasoning-gaps-in-large-language-models",
+      "relevance_score": 9,
+      "status": "draft",
+      "fetched_at": "2026-12-25T15:32:19.992585+00:00"
+    },
+    {
+      "id": "rss-20261225-028",
+      "title": "Glass-Box Your Compaction: Explaining and Controlling AgentWorking Memory with Graph Edits",
+      "category": "paper",
+      "slug": "glass-box-your-compaction-explaining-and-controlling-agentworking-memory-with-graph-edits",
+      "relevance_score": 9,
+      "status": "draft",
+      "fetched_at": "2026-12-25T15:32:19.992656+00:00"
+    },
+    {
+      "id": "rss-20261225-033",
+      "title": "Pseudonymized entity resolution with large language models",
+      "category": "paper",
+      "slug": "pseudonymized-entity-resolution-with-large-language-models",
+      "relevance_score": 9,
+      "status": "draft",
+      "fetched_at": "2026-12-25T15:32:19.992762+00:00"
+    },
+    {
+      "id": "rss-20261225-037",
+      "title": "Accumulated Expectations Improve Intelligent Agent Adaptation in Dynamic Environments",
+      "category": "paper",
+      "slug": "accumulated-expectations-improve-intelligent-agent-adaptation-in-dynamic-environments",
+      "relevance_score": 9,
+      "status": "draft",
+      "fetched_at": "2026-12-25T15:32:19.992804+00:00"
+    },
+    {
       "id": "github-20260616-009",
       "title": "SukritiC/ai-mastery-hub",
       "category": "other",
@@ -7156,6 +7417,60 @@
       "fetched_at": "2026-12-18T14:43:54.657212+00:00"
     },
     {
+      "id": "github-20261225-003",
+      "title": "ruankie/ecrivai",
+      "category": "tool",
+      "slug": "ruankie-ecrivai",
+      "relevance_score": 8,
+      "status": "draft",
+      "fetched_at": "2026-12-25T15:32:19.992233+00:00"
+    },
+    {
+      "id": "github-20261225-005",
+      "title": "MADEVAL/AngleCraft",
+      "category": "tool",
+      "slug": "madeval-anglecraft",
+      "relevance_score": 8,
+      "status": "draft",
+      "fetched_at": "2026-12-25T15:32:19.992261+00:00"
+    },
+    {
+      "id": "github-20261225-009",
+      "title": "akshaymittal143/CloudyBot-DevOps-AI",
+      "category": "tool",
+      "slug": "akshaymittal143-cloudybot-devops-ai",
+      "relevance_score": 8,
+      "status": "draft",
+      "fetched_at": "2026-12-25T15:32:19.992326+00:00"
+    },
+    {
+      "id": "github-20261225-013",
+      "title": "rasmurtech/DeepSeekDeepResearch",
+      "category": "tool",
+      "slug": "rasmurtech-deepseekdeepresearch",
+      "relevance_score": 8,
+      "status": "draft",
+      "fetched_at": "2026-12-25T15:32:19.992368+00:00"
+    },
+    {
+      "id": "rss-20261225-022",
+      "title": "MathStack-DE: A Natural-Language and Symbolic Mathematics Corpus with Executable Grading",
+      "category": "paper",
+      "slug": "mathstack-de-a-natural-language-and-symbolic-mathematics-corpus-with-executable-grading",
+      "relevance_score": 8,
+      "status": "draft",
+      "fetched_at": "2026-12-25T15:32:19.992566+00:00"
+    },
+    {
+      "id": "rss-20261225-035",
+      "title": "BG-AGT: Natural Language Driven Agentic Orchestration for End to End Bacterial Comparative Genomics",
+      "category": "paper",
+      "slug": "bg-agt-natural-language-driven-agentic-orchestration-for-end-to-end-bacterial-comparative-genomics",
+      "relevance_score": 8,
+      "status": "draft",
+      "fetched_at": "2026-12-25T15:32:19.992784+00:00"
+    },
+    {
       "id": "rss-20260616-023",
       "title": "Hyperdimensional computing for structured querying on tabular data embeddings",
       "category": "paper",
@@ -7525,6 +7840,15 @@
       "fetched_at": "2026-12-18T14:43:54.657047+00:00"
     },
     {
+      "id": "github-20261225-014",
+      "title": "JacKaL37/TheHardProblem",
+      "category": "research",
+      "slug": "jackal37-thehardproblem",
+      "relevance_score": 7,
+      "status": "draft",
+      "fetched_at": "2026-12-25T15:32:19.992375+00:00"
+    },
+    {
       "id": "rss-20260703-016",
       "title": "Liva AI (YC S25) Is Hiring",
       "category": "other",
@@ -7579,6 +7903,15 @@
       "fetched_at": "2026-12-18T14:43:54.657075+00:00"
     },
     {
+      "id": "rss-20261225-027",
+      "title": "From Open-World Ontologies to Runtime Assurance Contracts: An Event-Sourced Knowledge Graph Architecture",
+      "category": "paper",
+      "slug": "from-open-world-ontologies-to-runtime-assurance-contracts-an-event-sourced-knowledge-graph-architecture",
+      "relevance_score": 6,
+      "status": "draft",
+      "fetched_at": "2026-12-25T15:32:19.992630+00:00"
+    },
+    {
       "id": "rss-20260616-015",
       "title": "History of the Muddy Children Puzzle",
       "category": "paper",
@@ -7624,6 +7957,6 @@
       "fetched_at": "2026-12-12T01:09:08.693141+00:00"
     }
   ],
-  "total_count": 847,
-  "updated_at": "2026-12-18T14:43:54.664427+00:00"
+  "total_count": 884,
+  "updated_at": "2026-12-25T15:32:20.000707+00:00"
 }

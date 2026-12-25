@@ -1,0 +1,34 @@
+{
+  "id": "rss-20261225-022",
+  "title": "MathStack-DE: A Natural-Language and Symbolic Mathematics Corpus with Executable Grading",
+  "source": "rss_feed",
+  "source_url": "https://arxiv.org/abs/2612.37875",
+  "summary": "MathStack-DE是一个含2403道德语数学题的语料库，保留STACK可执行评分模板，用于评估模型数学推理与自动评分。",
+  "highlights": [
+    "包含2403道德语大学数学与数值计算题目",
+    "1604道STACK题保留可执行评分逻辑与部分分",
+    "模型全对率77.5%-95.0%，盲评micro-F1达65.8%"
+  ],
+  "tags": [
+    "mathematical reasoning",
+    "benchmark",
+    "dataset",
+    "stack",
+    "grading",
+    "llm evaluation",
+    "german",
+    "symbolic mathematics"
+  ],
+  "relevance_score": 8,
+  "score_reason": "涉及数学推理基准与模型自动评分评估",
+  "author": "Fahad Deshmukh, Lucy Weggler",
+  "published_at": "Fri, 25 Dec 2026 00:00:00 -0500",
+  "fetched_at": "2026-12-25T15:32:19.992566+00:00",
+  "status": "draft",
+  "category": "paper",
+  "channels": [
+    "telegram",
+    "feishu"
+  ],
+  "slug": "mathstack-de-a-natural-language-and-symbolic-mathematics-corpus-with-executable-grading"
+}

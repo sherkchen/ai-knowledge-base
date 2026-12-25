@@ -1,0 +1,34 @@
+{
+  "id": "rss-20261225-032",
+  "title": "Social Lens: Simulating and Benchmarking the Social Behavior of Language Models in Social Deduction Games",
+  "source": "rss_feed",
+  "source_url": "https://arxiv.org/abs/2612.38043",
+  "summary": "Social Lens平台模拟LLM在狼人杀与阿瓦隆中的社交行为，评测阅读、说服、欺骗等能力。",
+  "highlights": [
+    "开源平台支持混合模型参与狼人杀和阿瓦隆，并在检查点私下报告信念。",
+    "七个模型100局测试中，共享多数派胜率无法区分模型，但行为差异显著。",
+    "Gemini 3.8 Flash的指控带动投票频率是其他模型1.4倍，小镇怀疑度AUC随胜负为0.83 vs 0.47。"
+  ],
+  "tags": [
+    "social behavior",
+    "llm benchmarking",
+    "multi-agent systems",
+    "deception",
+    "persuasion",
+    "mafia game",
+    "avalon",
+    "simulation"
+  ],
+  "relevance_score": 10,
+  "score_reason": "直接评测LLM社交行为与智能体互动，属于AI核心主题",
+  "author": "Rishabh Patil, Nitesh Sarode, Pritish Uplavikar, Shubham Chakrawar",
+  "published_at": "Fri, 25 Dec 2026 00:00:00 -0500",
+  "fetched_at": "2026-12-25T15:32:19.992749+00:00",
+  "status": "draft",
+  "category": "paper",
+  "channels": [
+    "telegram",
+    "feishu"
+  ],
+  "slug": "social-lens-simulating-and-benchmarking-the-social-behavior-of-language-models-in-social-deduction-games"
+}
