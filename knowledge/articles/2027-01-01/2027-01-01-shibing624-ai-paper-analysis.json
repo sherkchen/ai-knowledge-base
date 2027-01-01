@@ -1,0 +1,33 @@
+{
+  "id": "github-20270101-002",
+  "title": "shibing624/ai-paper-analysis",
+  "source": "github_trending",
+  "source_url": "https://github.com/shibing624/ai-paper-analysis",
+  "summary": "每日深度解读AI前沿论文，涵盖LLM、智能体、RAG、强化学习等主题的中文分析仓库。",
+  "highlights": [
+    "每日更新AI前沿论文中文深度解读",
+    "覆盖LLM、Agent、RAG、RL等热门方向",
+    "适合中文读者跟进国际AI研究动态"
+  ],
+  "tags": [
+    "llm",
+    "agents",
+    "rag",
+    "reinforcement-learning",
+    "paper-analysis",
+    "chinese",
+    "ai-research"
+  ],
+  "relevance_score": 10,
+  "score_reason": "直接聚焦LLM、Agent、RAG、RL前沿论文解读",
+  "author": "shibing624",
+  "published_at": "2026-03-03T03:30:18Z",
+  "fetched_at": "2027-01-01T16:21:22.356738+00:00",
+  "status": "draft",
+  "category": "research",
+  "channels": [
+    "telegram",
+    "feishu"
+  ],
+  "slug": "shibing624-ai-paper-analysis"
+}

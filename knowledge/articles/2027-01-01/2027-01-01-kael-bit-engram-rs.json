@@ -1,0 +1,34 @@
+{
+  "id": "github-20270101-010",
+  "title": "kael-bit/engram-rs",
+  "source": "github_trending",
+  "source_url": "https://github.com/kael-bit/engram-rs",
+  "summary": "为AI智能体设计的记忆引擎：时间轴三层衰减/晋升+空间轴自组织主题树，混合搜索，LLM整合，单一Rust二进制。",
+  "highlights": [
+    "时间轴三层衰减/晋升机制与空间轴自组织主题树",
+    "支持混合搜索与LLM整合",
+    "单一Rust二进制，提供MCP服务器"
+  ],
+  "tags": [
+    "memory",
+    "ai-agents",
+    "mcp",
+    "rust",
+    "llm",
+    "hybrid-search",
+    "sqlite",
+    "agent-memory"
+  ],
+  "relevance_score": 9,
+  "score_reason": "直接服务AI Agent记忆与MCP，相关度高",
+  "author": "kael-bit",
+  "published_at": "2026-02-24T12:48:56Z",
+  "fetched_at": "2027-01-01T16:21:22.356795+00:00",
+  "status": "draft",
+  "category": "tool",
+  "channels": [
+    "telegram",
+    "feishu"
+  ],
+  "slug": "kael-bit-engram-rs"
+}

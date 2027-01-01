@@ -1,0 +1,34 @@
+{
+  "id": "github-20270101-004",
+  "title": "ruankie/ecrivai",
+  "source": "github_trending",
+  "source_url": "https://github.com/ruankie/ecrivai",
+  "summary": "全自动AI博客写作器，使用LangChain和GPT类LLM进行选题与内容生成",
+  "highlights": [
+    "全自动博客内容生成",
+    "基于LangChain框架",
+    "支持GPT与Gemini等LLM"
+  ],
+  "tags": [
+    "ai-blogger",
+    "ai-writer",
+    "langchain",
+    "automation",
+    "blog-engine",
+    "llm",
+    "content-generation",
+    "gpt"
+  ],
+  "relevance_score": 9,
+  "score_reason": "使用LangChain和LLM自动化内容生成，高度相关",
+  "author": "ruankie",
+  "published_at": "2023-01-28T11:14:50Z",
+  "fetched_at": "2027-01-01T16:21:22.356756+00:00",
+  "status": "draft",
+  "category": "tool",
+  "channels": [
+    "telegram",
+    "feishu"
+  ],
+  "slug": "ruankie-ecrivai"
+}

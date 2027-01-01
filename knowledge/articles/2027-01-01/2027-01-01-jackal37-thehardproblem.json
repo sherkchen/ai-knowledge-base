@@ -1,0 +1,33 @@
+{
+  "id": "github-20270101-018",
+  "title": "JacKaL37/TheHardProblem",
+  "source": "github_trending",
+  "source_url": "https://github.com/JacKaL37/TheHardProblem",
+  "summary": "关于意识边界与AI认知能力的研究材料与阅读讨论笔记",
+  "highlights": [
+    "探讨意识定义与LLM、AI模型认知能力的关系",
+    "包含阅读小组材料、讨论笔记及播客计划",
+    "关注智能体系统对人类认知能力的模拟"
+  ],
+  "tags": [
+    "consciousness",
+    "ai",
+    "llm",
+    "agents",
+    "philosophy",
+    "cognition",
+    "research"
+  ],
+  "relevance_score": 6,
+  "score_reason": "围绕LLM与智能体认知能力的哲学研究，相关但偏理论",
+  "author": "JacKaL37",
+  "published_at": "2024-08-20T20:19:59Z",
+  "fetched_at": "2027-01-01T16:21:22.356836+00:00",
+  "status": "draft",
+  "category": "research",
+  "channels": [
+    "telegram",
+    "feishu"
+  ],
+  "slug": "jackal37-thehardproblem"
+}
